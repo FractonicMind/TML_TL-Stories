@@ -1,5 +1,8 @@
 ## The State Between Yes and No
 
+
+![The_State_Between_Yes_and_No](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_State_Between_Yes_and_No.png)
+
 Nobody in the White House Situation Room could remember a briefing that had produced this particular variety of silence, because the silence was not respectful and not confused; it was the silence of five people performing arithmetic they did not like. The document lay in the center of the table like a defendant, dry as a phone directory, divided into numbered sections, each section packed with numbered principles, each principle accompanied by a short quotation, and not one sentence anywhere in it that softened its tone for the reader's comfort. The President had been told to read it ten days ago, and he had read it twice, and both times it had ended the same way: with the feeling that a stranger had quietly moved into the house of American power and rearranged the furniture according to a system of three. Ternary Logic, the cover page said, the evidentiary substrate for decisions that must survive scrutiny. Ternary. Not yes, not no, and something else in between that the document treated with more respect than it treated either of the other two.
 
 The President opened the meeting by asking the only fair question. Who among you took this seriously enough to test it, and what happened. There was a pause, which the National Security Advisor would later describe in his own notes as an involuntary Epistemic Hold, and then four hands rose at once, because for the past week each of them, independently, secretly, and with the mild shame of men and women who test strange machinery on government time, had run a pilot simulation of the TL framework on their own controlled models.
