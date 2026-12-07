@@ -2,6 +2,8 @@
 
 **A global invitation to help build the architecture of accountable intelligence and assured governance.**
 
+![The Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/Lantern_Keepers_Stories.png)
+
 The Lantern Keepers is an open, international invitation to people who believe that the future of intelligent systems should be shaped not only by what technology can do, but by whether its actions are justified, accountable, and worthy of human trust.
 
 This folder brings together the stories, narrative resources, and materials that introduce the Lantern Keepers and the shared ideas behind **Ternary Moral Logic (TML) and Ternary Logic (TL)**. They are presented together as connected expressions of a broader effort to make restraint, accountability, and legitimate governance part of how intelligent and consequential systems operate.
