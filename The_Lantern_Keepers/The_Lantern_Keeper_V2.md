@@ -1,7 +1,8 @@
-# THE LANTERN KEEPER — VERSION 2.0
+# The Lantern Keepers — V2.0. 
+
 ## *The Hundred Years After: A Forecast in Seven Movements*
 
-*"A framework that dies with its creator was a project. A framework that survives its creator becomes a principle."* — the Quotes Book, on legacy
+*"A framework that dies with its creator was a project. A framework that survives its creator becomes a principle."* — the Quotes Book
 
 ---
 
