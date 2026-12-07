@@ -70,19 +70,6 @@ The essential point is that participation is voluntary and contribution should b
 
 The long-term future of these ideas must not depend on one individual. It must be built through open documentation, independent examination, responsible stewardship, and the work of people willing to carry the principles forward.
 
-## Stories and resources in this folder
-
-This folder contains materials intended to introduce the Lantern Keepers through human stories and practical invitations.
-
-| Resource | Purpose |
-|---|---|
-| [The Search for the Lantern Keepers](GLM_The_Search_for_the_Lantern_Keepers.md) | A reusable narrative prompt for creating stories about people from different backgrounds who discover the ideas and decide how they might contribute. |
-| [The Underwriter's Pause](GLM_TML_Lantern_Keeper_The_Underwriters_Pause.md) | A story showing how a professional encounters the ideas through a concrete situation. |
-| [The Lantern Keeper, Version 2](The_Lantern_Keeper_V2.md) | A speculative future history exploring continuity, institutional challenges, and the long-term implications of the work. |
-| [Volodia Gvozdev](Volodia_Gvozdev.md) | A personal narrative within the Lantern Keepers collection. |
-
-These works use narrative to make complex ideas approachable. Fictional scenarios and future projections are explorations, not claims that particular capabilities, institutional endorsements, legal outcomes, or levels of adoption already exist.
-
 ## Explore the frameworks
 
 The stories are an entry point, not a substitute for the technical and foundational materials.
