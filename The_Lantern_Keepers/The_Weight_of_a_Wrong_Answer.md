@@ -2,7 +2,9 @@
 
 **How a quantitative analyst in Singapore discovered that the most dangerous moment in any algorithm is not when it fails, but when it succeeds without earning the right to.**
 
-*A Lantern Keepers Story - Story 1 of the Series*
+![The Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Weight_of_a_Wrong_Answer.png)
+
+*A Lantern Keepers Story*
 
 ---
 
