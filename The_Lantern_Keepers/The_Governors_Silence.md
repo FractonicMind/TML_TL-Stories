@@ -1,6 +1,8 @@
 # The Governor's Silence
 
-*Story 2 of The Lantern Keepers Series*
+*The Lantern Keepers Series*
+
+![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Governors_Silence.png)
 
 ## I. The System That Could Not Wait
 
