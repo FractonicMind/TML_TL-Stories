@@ -3,6 +3,8 @@
 *The Search for the Lantern Keepers*
 
 ![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Woman_Who_Made_the_Journey_Less_Lonely.png)
+“The Woman Who Made the Journey Less Lonely”, dedicated to Tien Nguyen. The lantern symbolizes the kindness and human presence that make difficult journeys less lonely.
+
 
 There are people who enter our lives because circumstances bring us together. We meet them in offices, hospitals, waiting rooms, and places we never imagined we would have to visit. At first, they are strangers with professional titles. We learn their names, recognize their faces, and gradually become familiar with their presence.
 
