@@ -3,6 +3,7 @@
 *The Lantern Keepers Series*
 
 ![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Governors_Silence.png)
+“The Woman Who Made the Journey Less Lonely”, dedicated to Tien Nguyen. The lantern symbolizes the kindness and human presence that make difficult journeys less lonely.
 
 ## I. The System That Could Not Wait
 
