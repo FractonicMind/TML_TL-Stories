@@ -3,7 +3,7 @@
 (A Test of Ternary Logic in the Library of Silence)
 
 
-![Суд Над Гукасяном](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/Суд_над_Гукасяном.png)
+![Суд Над Гукасяном](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Trial_of_Goukassian.png)
 
 The Library of Silence existed in no dimension known to humanity. It was a luxurious fracture between times—a place where epochs met for tea, where corridors smelled of parchment and ozone, and where ceilings dissolved into clouds of unwritten equations. Here, in the Hall of Forking Paths, gathered those who had ever changed the direction of human thought, and now they were to judge not a person—but an architecture.
 
