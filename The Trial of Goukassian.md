@@ -1,4 +1,4 @@
-# The Trial of Gukasyan
+# The Trial of Goukassian
 
 (A Test of Ternary Logic in the Library of Silence)
 
@@ -7,7 +7,7 @@
 
 The Library of Silence existed in no dimension known to humanity. It was a luxurious fracture between times—a place where epochs met for tea, where corridors smelled of parchment and ozone, and where ceilings dissolved into clouds of unwritten equations. Here, in the Hall of Forking Paths, gathered those who had ever changed the direction of human thought, and now they were to judge not a person—but an architecture.
 
-Lev Gukasyan entered last.
+Lev Goukassian entered last.
 
 He carried no folios, no scrolls. He carried a single thin folder labeled: "Ternary Logic. v.2.0. May 2026. Governance Kernel." His face was calm with that particular calmness that comes only after a diagnosis has taught a person to distinguish the important from the urgent.
 
@@ -127,7 +127,7 @@ Lev nodded and drew out the third sheet.
 
 III. The Lantern's Light and the Signature in Blood
 
-"The third pillar," Lev continued, "I called the 'Gukasyan Principle.' Not from vanity. But because its three parts—the Lantern, the Signature, and the License—were born not in the quiet of an office, but in a hospital room where I was told I had time for three books, and I managed to write thirty."
+"The third pillar," Lev continued, "I called the 'Goukassian Principle.' Not from vanity. But because its three parts—the Lantern, the Signature, and the License—were born not in the quiet of an office, but in a hospital room where I was told I had time for three books, and I managed to write thirty."
 
 The hall grew quieter.
 
@@ -389,7 +389,7 @@ On it was written:
 
 "Ternary Logic. v.2.0. May 2026. Governance Kernel."
 
-And below, in Gukasyan's own hand:
+And below, in Goukassian's own hand:
 
 "Pause when truth is uncertain. Refuse when harm is obvious. Act when truth is known. Three lines. But they are enough to guide a century."
 
