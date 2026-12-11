@@ -2,6 +2,9 @@
 
 ### A retired railway signal engineer rediscovers the discipline she spent a lifetime practicing, in a place she never expected to find it: the future of artificial intelligence.
 
+
+![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Signal_That_Would_Not_Change.png)
+
 **Cover image concept:** A calm evening railway junction in central Europe, warm amber signal lights glowing against a violet dusk sky. In the foreground, an elderly woman's weathered hand rests on a wooden signal lever mounted as a garden ornament. The mood is serene and institutional: old rails, new dawn, no dystopia. A small lantern glows on the signal post.
 
 ---
