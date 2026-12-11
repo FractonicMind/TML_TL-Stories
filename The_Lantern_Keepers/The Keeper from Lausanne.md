@@ -2,7 +2,7 @@
 
 ## A Story of an Enforcement Director Who Learned to Trust the Pause
 
-![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The Keeper from Lausanne.png)
+![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Keeper_from_Lausanne.png)
 
 Marc Vuilleumier had spent twenty-two years enforcing anti-money-laundering law in Switzerland, the last nine of them as Enforcement Director at a cantonal financial authority outside Lausanne. He had seen correspondent banking chains unravel across four jurisdictions, had sat across the table from compliance officers who swore their systems were sound, and had signed off on fines that ran into the hundreds of millions of francs, fines that institutions absorbed, budgeted for, and moved past within a fiscal quarter.
 
