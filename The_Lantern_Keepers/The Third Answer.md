@@ -2,8 +2,6 @@
 
 ### A Kenyan financial-crime investigator who learned that uncertainty destroys corridors discovers a framework that treats uncertainty as a question instead of a verdict, and decides that regulators may be the people Ternary Logic has been waiting for.
 
-**Cover image concept:** Dawn over Nairobi's skyline from the eleventh floor of a government building. On a desk by the window: stacks of suspicious transaction reports in grey folders, a steaming cup of chai, a laptop open to a diagram of three connected nodes, and a small brass lantern switched on against the pale morning light. In the background, the sun rises over the Ngong hills. The mood is institutional and calm: paperwork redeemed by purpose.
-
 ---
 
 The first thing Elias Kimani learned about money laundering was that the money never looks guilty.
@@ -107,7 +105,3 @@ The Lantern does not belong to its keepers. It belongs to whoever is willing to 
 Somewhere, that room is waiting for someone exactly as skeptical as you are.
 
 ---
-
-**SEO description:** A Kenyan financial-crime investigator who watched a remittance corridor die for the right reasons discovers Ternary Logic, an open framework that turns financial uncertainty into a governed, recorded, answerable pause. From alert queues to the third answer, and an invitation to Lantern Keepers.
-
-**Tags:** Anti-Money Laundering, Financial Crime, Compliance, Artificial Intelligence, Ternary Logic, Financial Regulation, Fintech, Accountability
