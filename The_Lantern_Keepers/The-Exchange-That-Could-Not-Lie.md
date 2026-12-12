@@ -2,7 +2,7 @@
 
 ### A cryptocurrency founder in Tallinn, whose own mother lost her savings to a vanished platform, discovers a rule she believes her whole industry was missing.
 
-![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Exchange_That_Could_Not_Lie).
+![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Exchange_That_Could_Not_Lie.png)
 
 Kristiina Tamm's mother never used the word "cryptocurrency" again after that winter.
 
