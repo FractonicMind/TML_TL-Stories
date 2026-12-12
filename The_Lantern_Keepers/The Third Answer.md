@@ -2,7 +2,7 @@
 
 ### A Kenyan financial-crime investigator who learned that uncertainty destroys corridors discovers a framework that treats uncertainty as a question instead of a verdict, and decides that regulators may be the people Ternary Logic has been waiting for.
 
----
+![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Third_Answer.png).
 
 The first thing Elias Kimani learned about money laundering was that the money never looks guilty.
 
