@@ -1,20 +1,6 @@
-**The Underwriter's Pause** 
+## **The Underwriter's Pause** 
 
-How a retired marine insurance underwriter in Marseille found in Ternary Moral Logic the documentation principle he had spent a career defending 
-
-**Cover Image Concept** 
-
-A weathered wooden desk in a study overlooking the Marseille harbor at dusk. On the desk: a closed leather underwriter's ledger, a reading lamp with warm light, and an open laptop displaying text. A single lantern, unlit, rests beside the ledger as if waiting. The harbor is darkening outside. No people, no faces, no technology more prominent than the ledger and the light. 
-
-**SEO Description** 
-
-A retired marine insurance underwriter in Marseille encounters Ternary Moral Logic through a Medium article and recognizes in its iron law, no log no action, the same audit trail principle that governed his thirty-five-year career at sea. A story about legacy, documentation, and why the future of AI governance needs the patience of people who have spent a lifetime asking what they do not know. 
-
-**Tags** 
-
-Ternary Moral Logic \| AI Governance \| Lantern Keepers \| Risk Management \| Algorithmic Accountability \| Audit Trails \| No Log No Action \| AI Ethics 
-
-\* \* \* 
+![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Underwriters_Pause.png)
 
 Etienne Marchand had spent thirty-five years asking the same question. Before every policy, before every premium calculation, before every signature that bound his company to a risk worth millions of euros, he asked: what do we not know? 
 
@@ -87,7 +73,7 @@ He thought of the line from the quotation document that had stayed with him the 
 
 He pressed send. 
 
-\* \* \* 
+* * * 
 
 If you are reading this and recognizing something, you may be a Lantern Keeper without knowing it yet. 
 
@@ -103,3 +89,4 @@ The Lantern does not belong to its keeper. It belongs to everyone willing to car
 If you are willing, the light is waiting for your hand. 
 
 Founder of Ternary Moral Logic: Lev Goukassian (ORCID: 0009-0006-5966-1243). The framework, its specifications, and the quotation document referenced in this story are publicly available under an open source license. This narrative is a work of fiction. The protagonist, his colleagues, and the cases described are invented. The framework, its documented case studies, and the quotations attributed to its founder are real. TML is presented throughout as a framework with potential, not as a proven solution. No adoption, endorsement, legal recognition, or achievement beyond what is documented in the public repository is claimed or implied.
+
