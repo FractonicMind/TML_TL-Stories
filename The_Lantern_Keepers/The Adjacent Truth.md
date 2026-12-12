@@ -2,8 +2,6 @@
 
 ### A Colombian human rights advocate who spent two years trying to disprove an AI verdict discovers a framework built on an unfamiliar premise: that the pause is not an obstacle to justice but its first instrument.
 
-**Cover image concept:** Morning light over the colonial rooftops of Bogotá. On a rooftop terrace, a woman in her forties stands beside a laptop and two cups of coffee, speaking with a young colleague. On the wall behind her hangs a faded poster of disappeared persons, next to a small figurine of a lantern made of recycled glass. The tone is dignified, humane, and quietly hopeful: evidence pinned in daylight, not conspiracy in shadow.
-
 ---
 
 Paula Andrea Muñoz inherited her suspicion of official narratives the way other people inherit furniture.
@@ -126,8 +124,3 @@ The Lantern does not belong to its keepers. It belongs to whoever is willing to 
 
 That room has room for you in it.
 
----
-
-**SEO description:** A Colombian human rights lawyer fights an algorithm that will not explain itself, then discovers Ternary Logic: a framework proposing due process for machines, where no action without a log. From AI verdicts to due process architecture, a story of advocacy and the governed pause.
-
-**Tags:** Human Rights, Artificial Intelligence, AI Accountability, Due Process, Ternary Logic, Digital Rights, Technology Justice, Civil Liberties
