@@ -2,7 +2,7 @@
 
 ### A Colombian human rights advocate who spent two years trying to disprove an AI verdict discovers a framework built on an unfamiliar premise: that the pause is not an obstacle to justice but its first instrument.
 
----
+![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Adjacent_Truth.png).
 
 Paula Andrea Muñoz inherited her suspicion of official narratives the way other people inherit furniture.
 
