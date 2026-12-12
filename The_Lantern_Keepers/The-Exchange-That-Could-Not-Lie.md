@@ -2,7 +2,7 @@
 
 ### A cryptocurrency founder in Tallinn, whose own mother lost her savings to a vanished platform, discovers a rule she believes her whole industry was missing.
 
----
+![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Exchange_That_Could_Not_Lie).
 
 Kristiina Tamm's mother never used the word "cryptocurrency" again after that winter.
 
@@ -70,14 +70,3 @@ The lantern does not belong to its keepers. It belongs to everyone willing to ca
 
 ---
 
-## Publication Notes
-
-**Title:** The Exchange That Could Not Lie
-
-**Subtitle:** A cryptocurrency founder in Tallinn, whose own mother lost her savings to a vanished platform, discovers a rule she believes her whole industry was missing.
-
-**Cover image concept:** A warm, hopeful image of a ferry deck crossing to Helsinki at golden hour, a woman reading on her phone, and, subtly overlaid in the sky, the faint glow of an unbreakable ledger line connecting Tallinn to the horizon. Institutional calm, human scale, optimism without hype. No coins, no logos, no dystopia.
-
-**SEO description:** An Estonian crypto exchange founder for everyday savers discovers Ternary Logic and its "No Log = No Action" rule. Her mother's story, the industry's trust wound, and an invitation to the Lantern Keepers.
-
-**Tags:** Cryptocurrency, Fintech, AI Ethics, Ternary Logic, Financial Trust, Human-AI Collaboration, Digital Assets, Lantern Keepers
