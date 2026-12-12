@@ -1,6 +1,6 @@
 ## The Last Lighthouse Keeper
 
-The Lantern Keepers: A Story of Ternary Logic, the Sea, and the Courage to Hesitate
+The Lantern Keepers: A Story of Ternary Logic, the Sea, and the Courage to Hesitate.
 
 ![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Last_Lighhouse_Keeper.png)
 
