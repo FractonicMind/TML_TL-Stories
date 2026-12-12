@@ -2,7 +2,7 @@
 
 ### A pension fund actuary in Johannesburg discovers a framework that gives artificial intelligence a third choice: to pause.
 
----
+![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Woman_Who_Taught_a_Machine_to_Hesitate.png).
 
 Naledi Mokoena had spent twenty-two years measuring the future, and she no longer trusted anyone who claimed to know it precisely.
 
