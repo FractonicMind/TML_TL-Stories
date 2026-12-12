@@ -2,7 +2,7 @@
 
 The Lantern Keepers: A Story of Ternary Logic, the Sea, and the Courage to Hesitate.
 
-![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Last_Lighhouse_Keeper.png)
+![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Last_Lighthouse_Keeper.png)
 
 Inga Sørensen, 52, Norway
 
