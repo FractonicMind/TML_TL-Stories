@@ -1,8 +1,9 @@
 # Why Did the Doctor Wait?
 
-*Lantern Keepers series*
 
-Dec 13, 2026 · @Lev Goukassian
+![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/Why_Did_the_Doctor_Wait.png).
+
+*Lantern Keepers series*
 
 ## **I. The Night Shift**
 
