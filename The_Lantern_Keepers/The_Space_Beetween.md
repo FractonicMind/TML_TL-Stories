@@ -1,6 +1,6 @@
 ### The Space Between the Incision and the Decision
 
-![TheLanternKeepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Space_Beetween.png)
+![TheLanternKeepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Space_Beetween.jpg)
 
 How a Japanese Surgeon, a Korean Colleague, and One Unanswered Question Discovered the Value of Epistemic Hold
 
