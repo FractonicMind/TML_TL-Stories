@@ -2,7 +2,7 @@
 
 *How a French banking officer discovered that the future of financial intelligence might depend on something the banking world had almost forgotten: the right to wait.*
 
-[The Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Third_Decision_at_a_Paris_Bank.png)
+![The Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Third_Decision_at_a_Paris_Bank.png)
 
 ## 1. A Man Who Trusted Numbers
 
