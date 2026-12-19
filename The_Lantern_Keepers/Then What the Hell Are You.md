@@ -8,7 +8,7 @@ This is a work of fiction. All people, organizations, events, conversations, act
 
 The grand ballroom of the Marina Bay Sands in Singapore was a cathedral of modern ambition, all glass and steel and polished surfaces reflecting the nervous energy of the Fortieth AAAI Conference on Artificial Intelligence. The air smelled of expensive coffee, the faint metallic tang of new laptops, and the subtle desperation of people who had flown halfway around the world to pretend they understood the future. Outside, the city’s skyline glittered like a circuit board, but inside, the real circuitry was human: central bankers in tailored suits adjusting their cufflinks like they were recalibrating the global economy, cybersecurity directors with the thousand-yard stare of people who had seen too many breaches, economists clutching tablets like life rafts, and institutional investors who looked like they were mentally calculating the ROI of every handshake. The hum of conversation was a symphony of jargon, a cacophony of “scalable,” “disruptive,” and “paradigm-shifting,” all delivered with the gravity of people who had just discovered fire but were too polite to scream about it.
 
-Lev Goukassian arrived late, which was just as well because no one noticed him. He was a man of average height, with the kind of face that seemed designed to be forgotten five minutes after meeting him, which was perfect for someone who had spent the last two decades being overlooked. He wore a slightly rumpled suit that had clearly been chosen for comfort over impression, and he carried a single, thin leather folder under his arm like it contained the secrets of the universe. Which, as it turned out, it kind of did.
+**Lev Goukassian** arrived late, which was just as well because no one noticed him. He was a man of average height, with the kind of face that seemed designed to be forgotten five minutes after meeting him, which was perfect for someone who had spent the last two decades being overlooked. He wore a slightly rumpled suit that had clearly been chosen for comfort over impression, and he carried a single, thin leather folder under his arm like it contained the secrets of the universe. Which, as it turned out, it kind of did.
 
 The conference organizers had slotted him into the afternoon session, a graveyard shift for presentations, sandwiched between a panel on “Ethical AI in Emerging Markets” and a workshop on “Blockchain for Social Good,” which everyone in the room knew was code for “blockchain for making more money while pretending to care.” Lev had been given twenty minutes, a mercy really, considering his lack of institutional affiliation. His bio in the program read simply: *Independent Researcher, Santa Monica, USA.* No PhD, no corporate title, no list of advisory boards. Just a name and a city, as if he were a tourist who had wandered in off the street.
 
@@ -34,7 +34,7 @@ Lev didn’t turn around. “It’s the Goukassian Vow. The foundation of the sy
 
 A ripple of movement passed through the room as people fumbled for their devices. A journalist from *Wired*, who had been live-tweeting the conference with increasing desperation, typed frantically, then stopped, her fingers hovering over the keyboard as she stared at the document. It was… a lot. Diagrams, equations, legal citations, code snippets, and what looked suspiciously like a constitutional preamble. She whispered to the man next to her, a venture capitalist who had already opened the file and was scrolling with the speed of someone who had just realized they were being audited. “What *is* this?”
 
-The VC didn’t answer. He was too busy reading.
+The venture capitalist didn’t answer. He was too busy reading.
 
 Lev, meanwhile, had abandoned all pretense of a traditional presentation. He leaned against the podium like it was a bar counter and he was explaining the meaning of life to a slightly drunk friend. “Modern systems,” he said, “are built on a fundamental flaw. They’re binary. They execute or they don’t. There’s no third option. No hesitation. No *‘I don’t know yet.’* And that’s a problem, because the world isn’t binary. Uncertainty exists. Harm exists. And if your system can’t account for that, it will, eventually, cause harm.”
 
@@ -74,7 +74,7 @@ The IMF regulator was now leaning so far forward he was in danger of toppling ou
 
 “Everything,” Lev confirmed. “The input, the uncertainty score, the mandate vectors that triggered the pause, the evidence gathered, the resolution path. All of it, cryptographically signed, anchored to a public blockchain. Immutable. Tamper-evident. *Always Memory.*”
 
-A murmur rippled through the room. The VC, who had been scrolling through the document with increasing intensity, suddenly sat up straight. “Blockchain? You’re proposing we anchor *every decision* to a blockchain?”
+A murmur rippled through the room. The venture capitalist, who had been scrolling through the document with increasing intensity, suddenly sat up straight. “Blockchain? You’re proposing we anchor *every decision* to a blockchain?”
 
 Lev shrugged. “Not every decision. Just the ones that matter. The ones where the system pauses. The ones where it refuses. The ones where it proceeds. But yes, the logs are anchored. Publicly. Permanently.” He tapped the screen again, and a snippet of code appeared, dense and impenetrable to most of the room. “This is the Moral Trace Log. It’s the forensic record of every governed decision. And it’s not just for show. It’s the *proof.* Proof that the system hesitated when it should have. Proof that it refused when it had to. Proof that it proceeded only when it was permitted to.”
 
@@ -122,7 +122,7 @@ The contractor nodded slowly. “And the DITL state?”
 
 “DITL provides the ternary signaling foundation. The Window Comparator and the Constitutional Gate are part of the enforcement path being specified around it. The engineering challenge is to preserve the distinction between a genuine NULL state and a corrupted or manipulated signal.”
 
-The room fell silent again, but this time it was the silence of people who had just realized that the ground beneath them might not be as solid as they’d thought. The journalist from *Wired* was now typing so fast her fingers were a blur, her earlier tweet half-finished in her drafts. The VC was muttering to himself, flipping between tabs on his laptop like a man possessed. The EU regulator had stopped taking notes and was now just staring at Lev, her expression unreadable.
+The room fell silent again, but this time it was the silence of people who had just realized that the ground beneath them might not be as solid as they’d thought. The journalist from *Wired* was now typing so fast her fingers were a blur, her earlier tweet half-finished in her drafts. The venture capitalist was muttering to himself, flipping between tabs on his laptop like a man possessed. The EU regulator had stopped taking notes and was now just staring at Lev, her expression unreadable.
 
 Then, from the back of the room, a voice cut through the murmur. It belonged to a woman in her late fifties, a professor emeritus from MIT who had been quietly observing the proceedings with the amused detachment of someone who had seen this movie before. “Mr. Goukassian,” she said, her voice carrying easily over the hush, “this is all very… impressive. But who *are* you?”
 
@@ -132,25 +132,25 @@ The professor’s eyebrows rose. “All of it?”
 
 “All of it.”
 
-She didn’t look convinced. Neither did the rest of the room. The VC, still scrolling, suddenly froze. His face went pale. “Wait a minute.” He tapped furiously at his keyboard, then turned to the person next to him, a cybersecurity researcher from Stanford. “Do a search. Lev Goukassian. Santa Monica.”
+She didn’t look convinced. Neither did the rest of the room. The venture capitalist, still scrolling, suddenly froze. His face went pale. “Wait a minute.” He tapped furiously at his keyboard, then turned to the person next to him, a cybersecurity researcher from Stanford. “Do a search. Lev Goukassian. Santa Monica.”
 
 The researcher frowned but complied. A second later, his eyes widened. “Oh.”
 
 “Oh *what*?” demanded the IMF regulator, craning his neck to see the screen.
 
-The researcher didn’t answer. He just kept scrolling, his expression shifting from confusion to disbelief to something like awe. The VC, meanwhile, had already pulled up a GitHub repository. His voice was barely above a whisper. “Seventy-six directories. Six hundred twenty-four files. Three thousand two hundred sixty commits.”
+The researcher didn’t answer. He just kept scrolling, his expression shifting from confusion to disbelief to something like awe. The venture capitalist, meanwhile, had already pulled up a GitHub repository. His voice was barely above a whisper. “Seventy-six directories. Six hundred twenty-four files. Three thousand two hundred sixty commits.”
 
 The professor leaned forward. “In how long?”
 
-The VC swallowed. “Six months.”
+The venture capitalist swallowed. “Six months.”
 
 A beat of silence. Then the military analyst barked out a laugh. “That’s impossible. No one writes that much code in six months.”
 
-“He didn’t write it,” the VC said, his voice hollow. “He *conducted* it.”
+“He didn’t write it,” the venture capitalist said, his voice hollow. “He *conducted* it.”
 
 The room went very still. Lev, sensing the shift in the air, turned slightly, his curiosity piqued. “Find something interesting?”
 
-The VC looked up, his face a mask of shock. “You’re not a coder.”
+The venture capitalist looked up, his face a mask of shock. “You’re not a coder.”
 
 Lev tilted his head. “No.”
 
@@ -162,7 +162,7 @@ Lev tilted his head. “No.”
 
 Lev’s smile was faint, almost sad. “No.”
 
-The VC’s fingers trembled as he scrolled. “Then what the hell *are* you?”
+The venture capitalist’s fingers trembled as he scrolled. “Then what the hell *are* you?”
 
 Lev didn’t answer. He didn’t need to. The room was filling with the sound of frantic typing, the clatter of keyboards as every person with a laptop and a Wi-Fi connection dug deeper. The journalist from *Wired* was the first to find it. Her voice was a mix of horror and fascination. “Oh my God. The 2008 crisis.”
 
@@ -172,17 +172,17 @@ The journalist didn’t look away from her screen. “He lost everything. His ho
 
 Lev didn’t flinch. He didn’t look away. He just waited.
 
-The VC found it next. His voice was hoarse. “August 2025. He stopped chemotherapy.” He looked up, his eyes meeting Lev’s. “You had cancer.”
+The venture capitalist found it next. His voice was hoarse. “August 2025. He stopped chemotherapy.” He looked up, his eyes meeting Lev’s. “You had cancer.”
 
 Lev nodded once, a small, almost imperceptible motion.
 
-The VC’s throat worked. “And you… stopped treatment.”
+The venture capitalist’s throat worked. “And you… stopped treatment.”
 
 “Reallocated resources,” Lev said, his voice as calm as if he were discussing the weather. “The vision became clear. Crystalline.”
 
 The room was dead silent now. No one was typing. No one was whispering. They were just… listening.
 
-The VC scrolled further, his face pale. “You… orchestrated them. The AIs.” He looked up, his voice barely audible. “Claude. ChatGPT. Gemini. Grok. Kimi. Qwen. DeepSeek. Ernie. You *conducted* them.”
+The venture capitalist scrolled further, his face pale. “You… orchestrated them. The AIs.” He looked up, his voice barely audible. “Claude. ChatGPT. Gemini. Grok. Kimi. Qwen. DeepSeek. Ernie. You *conducted* them.”
 
 Lev’s lips quirked, just for a second. “An AI symphony.”
 
@@ -194,7 +194,7 @@ The military analyst, who had been silent for the last few minutes, finally spok
 
 Lev’s eyes gleamed. “Ternary Moral Logic isn’t one architecture. It’s two. One for AI ethics. One for economic systems. Separate foundations. Separate publication paths. Built in parallel.”
 
-The VC’s hands were shaking. “And the stories? The *four hundred* of them?”
+The venture capitalist’s hands were shaking. “And the stories? The *four hundred* of them?”
 
 Lev’s smile widened, just a fraction. “*I’ve Read This Document So You Don’t Have To.* A repository. To translate the technical into the human.”
 
@@ -226,7 +226,7 @@ Then, slowly, the chaos began to rebuild itself. The initial shock gave way to a
 
 “Is already being built,” Lev interrupted. “The API spec is open. The schema is public. The hardware substrate is in development. And the first deployments are happening now.”
 
-The VC’s head snapped up. “Where?”
+The venture capitalist’s head snapped up. “Where?”
 
 Lev’s smile was the first truly amused expression he’d worn all day. “Wouldn’t you like to know.”
 
@@ -252,7 +252,7 @@ Lev’s smile was faint. “Then it pauses. And it explains. And if it can’t e
 
 The analyst didn’t look satisfied, but he didn’t have a better answer.
 
-The journalist from *Wired* was now typing so fast her keyboard sounded like a machine gun. The VC was muttering to himself, flipping between tabs like a man possessed. The EU regulator had pulled out her phone and was making a call, her voice low and urgent.
+The journalist from *Wired* was now typing so fast her keyboard sounded like a machine gun. The venture capitalist was muttering to himself, flipping between tabs like a man possessed. The EU regulator had pulled out her phone and was making a call, her voice low and urgent.
 
 And Lev? Lev just watched it all unfold, his expression calm, his posture relaxed. He didn’t look like a man who had just upended a conference. He looked like a man who had just finished explaining the obvious.
 
