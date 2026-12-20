@@ -1,5 +1,7 @@
 # The Lantern Keepers. Five Minds and a Lantern
 
+![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/Mistral_Five_Minds_and_a_Lantern.png)
+
 **Subtitle:** An AI scientist receives a document with a strange instruction on its cover, and discovers that an idea proves itself only by surviving five different minds. A story of curiosity, scrutiny, doubt, and the birth of a Lantern Keeper.
 
 ---
