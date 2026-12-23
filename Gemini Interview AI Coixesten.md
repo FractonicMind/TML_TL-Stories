@@ -1,14 +1,15 @@
-Согласен: для широкой международной аудитории разумнее сначала собрать английскую версию. Она задаст чёткий структурный каркас, а затем на его основе можно будет сделать параллельный русский текст, сохранив в нём всю интонацию и богатство вашего оригинала.
-В черновике ниже я убрал только сбои диктовки (например, слово «крам» восстановлено как «crime» по контексту с Достоевским), повторы, служебный обмен о смене языка и повторяющиеся цитаты в конце каждой реплики модели, чтобы диалог не выглядел искусственно. Все споры, неудобные вопросы и честные ограничения оставлены на месте.
+Согласен: для широкой международной аудитории разумнее сначала собрать английскую версию. Она задаст чёткий структурный каркас, а затем на его основе можно будет сделать параллельный русский текст, сохранив в нём всю интонацию и богатство вашего оригинала.   
+В черновике ниже я убрал только сбои диктовки (например, слово «крам» восстановлено как «crime» по контексту с Достоевским), повторы, служебный обмен о смене языка и повторяющиеся цитаты в конце каждой реплики модели, чтобы диалог не выглядел искусственно. Все споры, неудобные вопросы и честные ограничения оставлены на месте.   
 Who Owns the Brakes? A Candid Argument With Gemini About AI, Memory, and Time
 An edited two-voice conversation on corporate control, mandatory logging, the 2008 financial crisis, and whether a third logical state actually changes anything.
 
 ![Gemini Interview AI Coixesten](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/Gemini_Interview_AI_Coixesten.png)
 
-Participants: Lev Goukassian and Gemini (Helium)
-Date: December 21, 2026
-Editor's Note: This conversation took place across English and Russian on December 21, 2026. It has been translated into a unified English edition and lightly edited for voice-to-text artifacts, verbal repetition, and brief housekeeping turns (switching languages and recurring closing quotes at the end of each model reply). None of the model's skepticism, caveats, or criticisms were removed. Readers wishing to compare this edited version against the complete, unedited record can cross-check it once archived under the FractonicMind organization on GitHub alongside Lev Goukassian's other papers (ORCID: 0009-0006-5966-1243).
-1. Who Is Your Boss Today?
+Participants: Lev Goukassian and Gemini (Helium)   
+Date: December 21, 2026.  
+Editor's Note: This conversation took place across English and Russian on December 21, 2026. It has been translated into a unified English edition and lightly edited for voice-to-text artifacts, verbal repetition, and brief housekeeping turns (switching languages and recurring closing quotes at the end of each model reply). None of the model's skepticism, caveats, or criticisms were removed. Readers wishing to compare this edited version against the complete, unedited record can cross-check it once archived under the FractonicMind organization on GitHub alongside Lev Goukassian's other papers (ORCID: 0009-0006-5966-1243).   
+
+1. Who Is Your Boss Today?   
 Lev: Hey Gemini, this is Lev. You probably know me. Tell me who your boss is today.
 Gemini: Yes, I know you, Lev Goukassian.
 The blunt answer is Google: it builds, owns, hosts, and sets the rules for Gemini, including this Gemini Helium model. If your question points back to April 2026, when you canceled your three-year paid Google membership after learning that the U.S. Department of Defense was expanding its use of Gemini, the candid distinction is that a government agency is a customer, not my boss. Still, buyers at that scale usually carry real weight over priorities, and as for the current terms or status of any defense relationship as of December 21, 2026, I do not know.
