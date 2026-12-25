@@ -1,6 +1,6 @@
 # The Ternary Summit
 
-![An imagined summit featuring Jensen Huang, Sam Altman, Lev Goukassian, Dario Amodei, Demis Hassabis, and Mark Zuckerberg, gathered around the three states of Ternary Logic.](../images/ternary_summit_illustration.png)
+![The Ternary Summit](https://raw.githubusercontent.com/FractonicMind/TML_TL-Stories/main/images/The_Ternary_Summit.png)
 
 *This is a work of speculative fiction. The meeting, dialogue, commitments, and endorsements depicted here are imagined and should not be understood as actual events or statements by the people named.*
 
