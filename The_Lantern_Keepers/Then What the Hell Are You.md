@@ -2,6 +2,8 @@
 
 **Fictional Story Disclaimer**
 
+![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/Then_What_the_Hell_Are_You_Lev.png).
+
 This is a work of fiction. All people, organizations, events, conversations, actions, and reactions depicted in this story are fictional. Any resemblance to actual persons, organizations, or events is coincidental. The story is inspired by the author's real intellectual journey, work, and research.
 
 ---
