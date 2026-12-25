@@ -1,6 +1,6 @@
 The Man Who Thought He Had Seen Every Economic Crisis
 
-A Story from The Lantern Keepers Movement
+A Story from The Lantern Keepers Movement.
 
 ![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Man_Who_Thought_He_Had_Seen_Every_Economic_Crisis.png).
 
