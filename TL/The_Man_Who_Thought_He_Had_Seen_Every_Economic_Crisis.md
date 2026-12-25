@@ -2,6 +2,8 @@ The Man Who Thought He Had Seen Every Economic Crisis
 
 A Story from The Lantern Keepers Movement
 
+![IMAGE HERE]()
+
 The Fifth Person Became the First
 
 Professor Tomasz Zielinski had spent forty-two years studying economic systems, advising central banks, examining financial crises, and explaining to governments why the decisions they had made six months earlier had somehow become everyone else's problem.
