@@ -2,7 +2,7 @@
 
 *An AML investigator in Singapore discovers that the greatest weakness in financial intelligence may not be the inability to detect suspicious money, but the inability of financial systems to stop when they do not know enough.*
 
-![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Transaction_That_Waited.png)
+![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Transaction_That_Waited.png).
 
 **The Lantern Keepers | TL: The Search for the Lantern Keepers**
 
