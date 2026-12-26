@@ -1,4 +1,4 @@
-**The Constitution Beside the Engine** 
+# **The Constitution Beside the Engine** 
 
 ![The Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Constitution_Beside_the_Engine.png)
 
@@ -95,16 +95,5 @@ The Lantern does not belong to its keeper. It belongs to everyone willing to car
 
 If you are willing, the light is waiting for your hand. 
 
-Founder of Ternary Moral Logic: Lev Goukassian (ORCID: 0009-0006-5966-1243). The framework, its specifications, and the quotation document referenced in this story are publicly available under an open source license. This narrative is a work of fiction. The protagonist, his colleagues, his employer, and the laboratory described are invented. No real company, laboratory, or individual is named, depicted, or implied. The framework, its documented case studies, and the quotations attributed to its founder are real. TML is presented throughout as a framework with potential, not as a proven solution. No adoption, endorsement, legal recognition, or achievement beyond what is documented in the public repository is claimed or implied. The internal technical practices described, including reinforcement learning from human feedback and constitutional AI approaches, are widely documented in the published AI safety literature and do not describe any specific employer's proprietary methods.
+Founder of Ternary Moral Logic: Lev Goukassian ![ORCID: 0009-0006-5966-1243](https://orcid.org/0009-0006-5966-1243). The framework, its specifications, and the quotation document referenced in this story are publicly available under an open source license. This narrative is a work of fiction. The protagonist, his colleagues, his employer, and the laboratory described are invented. No real company, laboratory, or individual is named, depicted, or implied. The framework, its documented case studies, and the quotations attributed to its founder are real. TML is presented throughout as a framework with potential, not as a proven solution. No adoption, endorsement, legal recognition, or achievement beyond what is documented in the public repository is claimed or implied. The internal technical practices described, including reinforcement learning from human feedback and constitutional AI approaches, are widely documented in the published AI safety literature and do not describe any specific employer's proprietary methods.
 
-**Cover Image Concept** 
-
-A quiet engineering workspace at dusk. On the desk: two monitors, one displaying lines of code, the other showing a circuit diagram with three voltage levels. Between them, a single lantern, unlit, rests on a worn copy of an alignment research journal. The scene is lit by the warm glow of a desk lamp. Through the window, the dark silhouette of California coastal hills. No people, no company logos, no identifying details. 
-
-**SEO Description** 
-
-A safety research engineer at a leading language model lab in the Bay Area discovers Ternary Moral Logic through an alignment research newsletter, and recognizes in its core principle, that software can recommend ethics but hardware can require it, the structural limitation of his own career. A story about what an insider can contribute when the architecture he believes in cannot come from inside his employer. 
-
-**Tags** 
-
-Ternary Moral Logic \| AI Safety \| Lantern Keepers \| Hardware Governance \| AI Alignment \| Sacred Zero \| Dual-Lane Architecture \| AI Ethics 
