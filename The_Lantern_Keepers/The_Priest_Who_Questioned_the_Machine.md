@@ -913,7 +913,7 @@ And perhaps that was enough.
 
 **Editorial note:** This story uses the eight pillars and mechanisms described in *The Architecture of Assured Governance for Global Economic Systems*. It deliberately treats TL as an architecture under evaluation, not as a proven, universally deployed system. The protagonist's objections are part of the story, not obstacles to be persuaded away.&#x20;
 
-The Architecture Of Assured Governance for Global Economic Systems.md
+![The Architecture Of Assured Governance for Global Economic Systems](https://github.com/FractonicMind/TernaryLogic/blob/main/TL_Constitutional_Architecture_Assured_Governance_v.3.0.md.)
 
 
 
