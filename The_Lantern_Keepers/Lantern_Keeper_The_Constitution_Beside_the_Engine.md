@@ -1,6 +1,6 @@
 **The Constitution Beside the Engine** 
 
-![The Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/GLM_TML_Lantern_Keeper_03_The_Constitution_Beside_the_Engine.png)
+![The Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Constitution_Beside_the_Engine.png)
 
 How an AI safety engineer at one of the world's leading language model labs encountered Ternary Moral Logic, and recognized in its hardware boundary the one thing his company's safety approach could not provide 
 
