@@ -1,4 +1,7 @@
 ## Друг, которому я показал фонарь
+
+![Volodia_Gvozdev](https://raw.githubusercontent.com/FractonicMind/TML_TL-Stories/main/images/The_Friend_Who_Did_Not_Carry_the_Lantern.png)
+
 ### The Search for the Lantern Keepers
 
 *История о дружбе, доверии и наследии, которое не принадлежит никому.*
