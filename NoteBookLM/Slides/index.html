@@ -1,339 +1,256 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Visual slide decks on Ternary Moral Logic (TML) and Ternary Logic (TL) by Lev Goukassian. Covers the Sacred Zero, Constitutional Gate, DLLA-TL hardware architecture, Tri-Cameral Governance, Goukassian Principle, Epistemic Hold, and AI governance frameworks published in AI and Ethics (Springer Nature).">
-  <meta name="keywords" content="Ternary Moral Logic slides, Ternary Logic presentation, Sacred Zero, Epistemic Hold, Constitutional Gate, DLLA-TL, Lev Goukassian, AI governance, hardware ethics, Tri-Cameral Governance, Goukassian Principle, AI safety architecture, FractonicMind">
-  <meta name="author" content="Lev Goukassian">
-  <title>Slides | TML & TL Media Library</title>
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500&display=swap');
-
-    :root {
-      --navy: #0a0f2c;
-      --navy-mid: #111a3e;
-      --navy-light: #1a2755;
-      --gold: #c9a84c;
-      --gold-light: #e8c97a;
-      --gold-dim: #8a6f2e;
-      --white: #f0eeea;
-      --grey: #8a9bb5;
-    }
-
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-
-    body {
-      background: var(--navy);
-      color: var(--white);
-      font-family: 'Inter', sans-serif;
-      font-weight: 300;
-      line-height: 1.7;
-    }
-
-    header {
-      background: linear-gradient(180deg, #060b1f 0%, var(--navy) 100%);
-      border-bottom: 1px solid var(--gold-dim);
-      padding: 50px 40px 40px;
-    }
-
-    .breadcrumb {
-      font-size: 11px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      color: var(--gold-dim);
-      margin-bottom: 20px;
-    }
-
-    .breadcrumb a { color: var(--gold-dim); text-decoration: none; }
-    .breadcrumb a:hover { color: var(--gold); }
-
-    h1 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(2rem, 4vw, 3.2rem);
-      font-weight: 700;
-      color: var(--white);
-      margin-bottom: 10px;
-    }
-
-    h1 span { color: var(--gold); }
-
-    .header-desc {
-      font-size: 0.92rem;
-      color: var(--grey);
-      max-width: 680px;
-      margin-top: 10px;
-    }
-
-    main {
-      max-width: 1060px;
-      margin: 0 auto;
-      padding: 60px 40px;
-    }
-
-    .theme-section {
-      margin-bottom: 60px;
-    }
-
-    .theme-header {
-      display: flex;
-      align-items: baseline;
-      gap: 16px;
-      margin-bottom: 20px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--navy-light);
-    }
-
-    .theme-title {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.4rem;
-      font-weight: 600;
-      color: var(--gold-light);
-    }
-
-    .theme-count {
-      font-size: 10px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      color: var(--gold-dim);
-    }
-
-    .theme-desc {
-      font-size: 0.87rem;
-      color: var(--grey);
-      margin-bottom: 20px;
-      max-width: 760px;
-    }
-
-    .deck-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap: 12px;
-    }
-
-    .deck-link {
-      display: block;
-      background: var(--navy-mid);
-      border: 1px solid var(--navy-light);
-      padding: 14px 18px;
-      text-decoration: none;
-      color: var(--white);
-      font-size: 0.85rem;
-      transition: all 0.2s;
-      border-left: 2px solid transparent;
-    }
-
-    .deck-link:hover {
-      border-left-color: var(--gold);
-      background: var(--navy-light);
-      color: var(--gold-light);
-    }
-
-    .deck-format {
-      font-size: 9px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--gold-dim);
-      margin-bottom: 4px;
-    }
-
-    .back-link {
-      display: inline-block;
-      font-size: 11px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--gold-dim);
-      text-decoration: none;
-      margin-bottom: 50px;
-      transition: color 0.2s;
-    }
-
-    .back-link:hover { color: var(--gold); }
-
-    footer {
-      border-top: 1px solid var(--navy-light);
-      padding: 30px 40px;
-      text-align: center;
-      font-size: 11px;
-      letter-spacing: 1px;
-      color: var(--gold-dim);
-    }
-
-    @media (max-width: 600px) {
-      header { padding: 36px 20px 28px; }
-      main { padding: 36px 20px; }
-    }
-  </style>
-</head>
-<body>
-
-<header>
-  <p class="breadcrumb"><a href="../index.html">← Media Library</a> &nbsp;/&nbsp; Slides</p>
-  <h1>Slides &amp; <span>Decks</span></h1>
-  <p class="header-desc">Visual architecture of Ternary Moral Logic (TML) and Ternary Logic (TL) by Lev Goukassian. Each deck visualizes a different dimension of the frameworks, from philosophical foundations to hardware circuit design. PDF files open directly in your browser.</p>
-</header>
-
-<main>
-
-  <a class="back-link" href="../index.html">← Back to Media Library</a>
-
-  <!-- THEME 1: FOUNDATIONS -->
-  <div class="theme-section">
-    <div class="theme-header">
-      <p class="theme-title">Foundations: The Sacred Zero & Core Philosophy</p>
-      <p class="theme-count">Core Decks</p>
-    </div>
-    <p class="theme-desc">The foundational decks introducing TML and TL: the triadic -1/0/+1 decision architecture, the Sacred Zero as the protected right to pause, the Goukassian Vow, and the paradigm shift from binary capability to ternary legitimacy.</p>
-    <div class="deck-grid">
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Logic.pdf" target="_blank"><p class="deck-format">PDF</p>Ternary Moral Logic</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Logic.pptx" target="_blank"><p class="deck-format">PPTX</p>Ternary Moral Logic</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/THE_SACRED_ZERO.pdf" target="_blank"><p class="deck-format">PDF</p>The Sacred Zero</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Sacred_Zero_Framework.pdf" target="_blank"><p class="deck-format">PDF</p>The Sacred Zero Framework</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Drafting_the_Sacred_Zero.pdf" target="_blank"><p class="deck-format">PDF</p>Drafting the Sacred Zero</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Sacred_Pause.pdf" target="_blank"><p class="deck-format">PDF</p>The Sacred Pause</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Logic.pptx" target="_blank"><p class="deck-format">PPTX</p>Ternary Logic</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Anatomy.pdf" target="_blank"><p class="deck-format">PDF</p>Ternary Moral Anatomy</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Anatomy.pptx" target="_blank"><p class="deck-format">PPTX</p>Ternary Moral Anatomy</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/From_Binary_Illusion_to_Ternary_Reality.pptx" target="_blank"><p class="deck-format">PPTX</p>From Binary Illusion to Ternary Reality</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Goukassian_Promise.pdf" target="_blank"><p class="deck-format">PDF</p>The Goukassian Promise</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Goukassian_Protocol.pdf" target="_blank"><p class="deck-format">PDF</p>The Goukassian Protocol</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Goukassian_Vow_Audit.pdf" target="_blank"><p class="deck-format">PDF</p>The Goukassian Vow Audit</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/A_Book_of_Living_Ideas.pptx" target="_blank"><p class="deck-format">PPTX</p>A Book of Living Ideas</a>
-    </div>
-  </div>
-
-  <!-- THEME 2: ARCHITECTURE OF HESITATION -->
-  <div class="theme-section">
-    <div class="theme-header">
-      <p class="theme-title">The Architecture of Hesitation</p>
-      <p class="theme-count">Core Series</p>
-    </div>
-    <p class="theme-desc">The flagship series exploring hesitation as a structural, architectural, and constitutional property of intelligent systems. Covers the Epistemic Hold, the Constitutional Gate, and the physics of the Sacred Pause.</p>
-    <div class="deck-grid">
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation.pdf" target="_blank"><p class="deck-format">PDF</p>The Architecture of Hesitation</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation.pptx" target="_blank"><p class="deck-format">PPTX</p>The Architecture of Hesitation</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecture_of_Hesitation.pdf" target="_blank"><p class="deck-format">PDF</p>Architecture of Hesitation</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecture_of_Hesitation.pptx" target="_blank"><p class="deck-format">PPTX</p>Architecture of Hesitation</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architect_of_Hesitation.pdf" target="_blank"><p class="deck-format">PDF</p>Architect of Hesitation</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architect_of_Hesitation.pdf" target="_blank"><p class="deck-format">PDF</p>The Architect of Hesitation</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_the_Pause.pdf" target="_blank"><p class="deck-format">PDF</p>Architecting the Pause</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Pause_Protocol.pdf" target="_blank"><p class="deck-format">PDF</p>The Pause Protocol</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Doubt.pdf" target="_blank"><p class="deck-format">PDF</p>The Architecture of Doubt</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Hardware_of_Hesitation.pptx" target="_blank"><p class="deck-format">PPTX</p>The Hardware of Hesitation</a>
-    </div>
-  </div>
-
-  <!-- THEME 3: HARDWARE & SILICON -->
-  <div class="theme-section">
-    <div class="theme-header">
-      <p class="theme-title">Constitutional Silicon & Hardware Implementation</p>
-      <p class="theme-count">Technical Series</p>
-    </div>
-    <p class="theme-desc">The technical implementation series: DLLA-TL, the Constitutional Gate as a Muller C-element, TaOx Bilayer Memristive Devices, the Irreversibility Gap, Phase 1.5 deployable on current binary hardware, and the Adversarial Threat Matrix.</p>
-    <div class="deck-grid">
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Constitutional_Silicon.pdf" target="_blank"><p class="deck-format">PDF</p>Constitutional Silicon</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Constitutional_Silicon.pptx" target="_blank"><p class="deck-format">PPTX</p>Constitutional Silicon</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Silicon_Constitutionalism.pdf" target="_blank"><p class="deck-format">PDF</p>Silicon Constitutionalism</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Silicon_Constitutionalism.pptx" target="_blank"><p class="deck-format">PPTX</p>Silicon Constitutionalism</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Silicon_Constitution.pdf" target="_blank"><p class="deck-format">PDF</p>The Silicon Constitution</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_DLLA-TL_Blueprint.pdf" target="_blank"><p class="deck-format">PDF</p>The DLLA-TL Blueprint</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Hardware_Enforced_Ternary_Governance.pptx" target="_blank"><p class="deck-format">PPTX</p>Hardware Enforced Ternary Governance</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Constitutional_AI_Runtime_Enforcement.pptx" target="_blank"><p class="deck-format">PPTX</p>Constitutional AI Runtime Enforcement</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Constitutional_Circuit.pdf" target="_blank"><p class="deck-format">PDF</p>The Constitutional Circuit</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Constitutional_Blueprint.pdf" target="_blank"><p class="deck-format">PDF</p>The Constitutional Blueprint</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Constitutional_Substrate.pdf" target="_blank"><p class="deck-format">PDF</p>The Constitutional Substrate</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Governance_to_Silicon.pptx" target="_blank"><p class="deck-format">PPTX</p>Governance to Silicon</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Hardened_AI_Gateways.pdf" target="_blank"><p class="deck-format">PDF</p>Hardened AI Gateways</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/THE_THIRD_VOLTAGE.pptx" target="_blank"><p class="deck-format">PPTX</p>The Third Voltage</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Silicon_Restraint.pptx" target="_blank"><p class="deck-format">PPTX</p>Silicon Restraint</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Logic_Hardware_Governance.pptx" target="_blank"><p class="deck-format">PPTX</p>Ternary Logic Hardware Governance</a>
-    </div>
-  </div>
-
-  <!-- THEME 4: GOVERNANCE ARCHITECTURE -->
-  <div class="theme-section">
-    <div class="theme-header">
-      <p class="theme-title">Governance Architecture & Accountability</p>
-      <p class="theme-count">Governance Series</p>
-    </div>
-    <p class="theme-desc">Tri-Cameral Governance (Technical Council, Stewardship Custodians, Smart Contract Treasury), Merkle-Batched Moral Trace Logs, the Hybrid Shield, the Anchor of Truth on public blockchains, and cross-border moral geometry.</p>
-    <div class="deck-grid">
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Governance_Architecture.pdf" target="_blank"><p class="deck-format">PDF</p>Ternary Governance Architecture</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/AI_Governance_Architecture.pptx" target="_blank"><p class="deck-format">PPTX</p>AI Governance Architecture</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Assured_Governance_Architecture.pdf" target="_blank"><p class="deck-format">PDF</p>Assured Governance Architecture</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Assured_Governance_Architecture.pptx" target="_blank"><p class="deck-format">PPTX</p>Assured Governance Architecture</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/TML_Assured_Governance.pdf" target="_blank"><p class="deck-format">PDF</p>TML Assured Governance</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/TML_Constitutional_Architecture.pdf" target="_blank"><p class="deck-format">PDF</p>TML Constitutional Architecture</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Accountability.pdf" target="_blank"><p class="deck-format">PDF</p>The Architecture of Accountability</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Accountability.pptx" target="_blank"><p class="deck-format">PPTX</p>The Architecture of Accountability</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Accountable_Intelligence_Blueprint.pptx" target="_blank"><p class="deck-format">PPTX</p>Accountable Intelligence Blueprint</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Sovereign_Ternary_Governance.pdf" target="_blank"><p class="deck-format">PDF</p>Sovereign Ternary Governance</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Sovereign_Ternary_Logic.pptx" target="_blank"><p class="deck-format">PPTX</p>Sovereign Ternary Logic</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Triadic_Sovereignty.pdf" target="_blank"><p class="deck-format">PDF</p>Triadic Sovereignty</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Glass_Vault.pdf" target="_blank"><p class="deck-format">PDF</p>The Glass Vault</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architectural_Ledger.pptx" target="_blank"><p class="deck-format">PPTX</p>The Architectural Ledger</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_50_Year_AI_Governance_Blueprint.pptx" target="_blank"><p class="deck-format">PPTX</p>The 50-Year AI Governance Blueprint</a>
-    </div>
-  </div>
-
-  <!-- THEME 5: CONSCIENCE & RESTRAINT -->
-  <div class="theme-section">
-    <div class="theme-header">
-      <p class="theme-title">Architecture of Conscience & Restraint</p>
-      <p class="theme-count">Philosophy Series</p>
-    </div>
-    <p class="theme-desc">The philosophical and ethical dimensions: conscience as structural property, restraint as constitutional mandate, legacy and stewardship, the Creator's Responsibility, and the long-term moral architecture of AI civilization.</p>
-    <div class="deck-grid">
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Conscience.pdf" target="_blank"><p class="deck-format">PDF</p>The Architecture of Conscience</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecture_of_Conscience.pdf" target="_blank"><p class="deck-format">PDF</p>Architecture of Conscience</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_AI_Conscience.pdf" target="_blank"><p class="deck-format">PDF</p>Architecting AI Conscience</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Machine_Conscience.pdf" target="_blank"><p class="deck-format">PDF</p>Architecting Machine Conscience</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Restraint.pdf" target="_blank"><p class="deck-format">PDF</p>The Architecture of Restraint</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Restraint.pptx" target="_blank"><p class="deck-format">PPTX</p>The Architecture of Restraint</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecture_of_Restraint.pdf" target="_blank"><p class="deck-format">PDF</p>Architecture of Restraint</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Blueprint_of_Conscience.pdf" target="_blank"><p class="deck-format">PDF</p>The Blueprint of Conscience</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Blueprint_of_a_Conscience.pdf" target="_blank"><p class="deck-format">PDF</p>The Blueprint of a Conscience</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Physics_of_Conscience.pptx" target="_blank"><p class="deck-format">PPTX</p>The Physics of Conscience</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Load_Bearing_AI.pdf" target="_blank"><p class="deck-format">PDF</p>Load Bearing AI</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Responsibility.pdf" target="_blank"><p class="deck-format">PDF</p>The Architecture of Responsibility</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Responsibility.pdf" target="_blank"><p class="deck-format">PDF</p>Architecting Responsibility</a>
-    </div>
-  </div>
-
-  <!-- THEME 6: LEGACY & ETERNITY -->
-  <div class="theme-section">
-    <div class="theme-header">
-      <p class="theme-title">Legacy, Eternity & Stewardship</p>
-      <p class="theme-count">Legacy Series</p>
-    </div>
-    <p class="theme-desc">The long arc of TML and TL: building while time is visible, the Janitor of Eternity, architectural legacy, planetary stewardship, and the Earth Protection Mandate giving the biosphere a cryptographic seat at every AI governance table.</p>
-    <div class="deck-grid">
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Building_While_Time_Is_Visible.pdf" target="_blank"><p class="deck-format">PDF</p>Building While Time Is Visible</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/When_Time_Becames_Visible.pdf" target="_blank"><p class="deck-format">PDF</p>When Time Became Visible</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Janitor_of_Eternity.pdf" target="_blank"><p class="deck-format">PDF</p>The Janitor of Eternity</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architect_of_Eternity.pdf" target="_blank"><p class="deck-format">PDF</p>Architect of Eternity</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architect_of_Eternity.pdf" target="_blank"><p class="deck-format">PDF</p>The Architect of Eternity</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecture_of_Legacy.pdf" target="_blank"><p class="deck-format">PDF</p>Architecture of Legacy</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Ternary_Legacy.pdf" target="_blank"><p class="deck-format">PDF</p>The Ternary Legacy</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Legacy.pdf" target="_blank"><p class="deck-format">PDF</p>Architecting Legacy</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Earth_Mandate.pdf" target="_blank"><p class="deck-format">PDF</p>The Earth Mandate</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Earth_Mandate.pptx" target="_blank"><p class="deck-format">PPTX</p>The Earth Mandate</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Earth_Protection_Mandate.pptx" target="_blank"><p class="deck-format">PPTX</p>The Earth Protection Mandate</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Planetary_Stewardship.pptx" target="_blank"><p class="deck-format">PPTX</p>Architecting Planetary Stewardship</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Hardwiring_Planetary_Defense.pdf" target="_blank"><p class="deck-format">PDF</p>Hardwiring Planetary Defense</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Living_Blueprint.pdf" target="_blank"><p class="deck-format">PDF</p>The Living Blueprint</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Ternary_Horizon.pdf" target="_blank"><p class="deck-format">PDF</p>The Ternary Horizon</a>
-      <a class="deck-link" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Ternary_Covenant.pdf" target="_blank"><p class="deck-format">PDF</p>The Ternary Covenant</a>
-    </div>
-  </div>
-
-</main>
-
-<footer>
-  <a href="../index.html" style="color: var(--gold-dim); text-decoration:none;">← Media Library</a> &nbsp;|&nbsp;
-  Lev Goukassian &nbsp;|&nbsp;
-  <a href="https://github.com/FractonicMind/TML_TL-Stories/tree/main/NoteBookLM/Slides" style="color: var(--gold-dim); text-decoration:none;">GitHub Slides Folder</a>
-</footer>
-
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Slides and Presentations | NotebookLM Archive</title><meta name="description" content="256 usable PDF and PowerPoint files. Two empty 2-byte PDF uploads are excluded."><meta name="robots" content="index,follow"><link rel="canonical" href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/index.html"><style>:root{color-scheme:light dark;--bg:#101820;--panel:#18232d;--text:#edf2f5;--muted:#a9b7c2;--line:#33434f;--link:#8fc9ff}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:34px 20px 60px}a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}h1{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15}.muted,small{color:var(--muted)}input{width:100%;padding:13px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--text);font:inherit;margin:18px 0}.list{list-style:none;padding:0;display:grid;gap:8px}.item{display:flex;justify-content:space-between;gap:14px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}.item a{overflow-wrap:anywhere}small{white-space:nowrap}@media(max-width:600px){.item{display:grid}small{white-space:normal}}</style></head><body><main><p class="muted"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/index.html">Archive home</a> / Slides</p><h1>Slides and Presentations</h1><p class="muted">256 usable PDF and PowerPoint files. Two empty 2-byte PDF uploads are excluded.</p><input id="q" type="search" placeholder="Search this collection…" aria-label="Search this collection"><p class="muted" id="count">256 files</p><ul class="list" id="items"><li class="item" data-search="a_book_of_living_ideas.pptx a book of living ideas"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/A_Book_of_Living_Ideas.pptx" target="_blank" rel="noopener">A Book of Living Ideas</a><small>PPTX · 17.8 MB</small></li>
+<li class="item" data-search="accountable_intelligence_blueprint.pptx accountable intelligence blueprint"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Accountable_Intelligence_Blueprint.pptx" target="_blank" rel="noopener">Accountable Intelligence Blueprint</a><small>PPTX · 21.8 MB</small></li>
+<li class="item" data-search="ai_governance_architecture.pptx ai governance architecture"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/AI_Governance_Architecture.pptx" target="_blank" rel="noopener">AI Governance Architecture</a><small>PPTX · 22.3 MB</small></li>
+<li class="item" data-search="architect_of_eternity.pdf architect of eternity"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architect_of_Eternity.pdf" target="_blank" rel="noopener">Architect of Eternity</a><small>PDF · 14.9 MB</small></li>
+<li class="item" data-search="architect_of_hesitation.pdf architect of hesitation"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architect_of_Hesitation.pdf" target="_blank" rel="noopener">Architect of Hesitation</a><small>PDF · 17.2 MB</small></li>
+<li class="item" data-search="architecting_accountable_ai-1.pdf architecting accountable ai-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Accountable_AI-1.pdf" target="_blank" rel="noopener">Architecting Accountable AI-1</a><small>PDF · 18.1 MB</small></li>
+<li class="item" data-search="architecting_accountable_ai-1.pptx architecting accountable ai-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Accountable_AI-1.pptx" target="_blank" rel="noopener">Architecting Accountable AI-1</a><small>PPTX · 23.1 MB</small></li>
+<li class="item" data-search="architecting_accountable_ai.pdf architecting accountable ai"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Accountable_AI.pdf" target="_blank" rel="noopener">Architecting Accountable AI</a><small>PDF · 20.0 MB</small></li>
+<li class="item" data-search="architecting_accountable_ai.pptx architecting accountable ai"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Accountable_AI.pptx" target="_blank" rel="noopener">Architecting Accountable AI</a><small>PPTX · 26.3 MB</small></li>
+<li class="item" data-search="architecting_ai_accountability.pdf architecting ai accountability"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_AI_Accountability.pdf" target="_blank" rel="noopener">Architecting AI Accountability</a><small>PDF · 21.1 MB</small></li>
+<li class="item" data-search="architecting_ai_conscience.pdf architecting ai conscience"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_AI_Conscience.pdf" target="_blank" rel="noopener">Architecting AI Conscience</a><small>PDF · 16.0 MB</small></li>
+<li class="item" data-search="architecting_ai_governance.pptx architecting ai governance"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_AI_Governance.pptx" target="_blank" rel="noopener">Architecting AI Governance</a><small>PPTX · 18.2 MB</small></li>
+<li class="item" data-search="architecting_assured_governance.pdf architecting assured governance"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Assured_Governance.pdf" target="_blank" rel="noopener">Architecting Assured Governance</a><small>PDF · 20.6 MB</small></li>
+<li class="item" data-search="architecting_civilizational_trust.pptx architecting civilizational trust"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Civilizational_Trust.pptx" target="_blank" rel="noopener">Architecting Civilizational Trust</a><small>PPTX · 15.9 MB</small></li>
+<li class="item" data-search="architecting_conscience (2).pdf architecting conscience (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Conscience%20(2).pdf" target="_blank" rel="noopener">Architecting Conscience (copy)</a><small>PDF · 23.0 MB</small></li>
+<li class="item" data-search="architecting_conscience.pdf architecting conscience"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Conscience.pdf" target="_blank" rel="noopener">Architecting Conscience</a><small>PDF · 20.2 MB</small></li>
+<li class="item" data-search="architecting_conscience.pptx architecting conscience"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Conscience.pptx" target="_blank" rel="noopener">Architecting Conscience</a><small>PPTX · 24.6 MB</small></li>
+<li class="item" data-search="architecting_digital_conscience.pdf architecting digital conscience"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Digital_Conscience.pdf" target="_blank" rel="noopener">Architecting Digital Conscience</a><small>PDF · 20.9 MB</small></li>
+<li class="item" data-search="architecting_legacy.pdf architecting legacy"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Legacy.pdf" target="_blank" rel="noopener">Architecting Legacy</a><small>PDF · 18.9 MB</small></li>
+<li class="item" data-search="architecting_machine_conscience (2).pdf architecting machine conscience (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Machine_Conscience%20(2).pdf" target="_blank" rel="noopener">Architecting Machine Conscience (copy)</a><small>PDF · 22.3 MB</small></li>
+<li class="item" data-search="architecting_machine_conscience (3).pdf architecting machine conscience (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Machine_Conscience%20(3).pdf" target="_blank" rel="noopener">Architecting Machine Conscience (copy)</a><small>PDF · 22.9 MB</small></li>
+<li class="item" data-search="architecting_machine_conscience.pdf architecting machine conscience"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Machine_Conscience.pdf" target="_blank" rel="noopener">Architecting Machine Conscience</a><small>PDF · 23.1 MB</small></li>
+<li class="item" data-search="architecting_planetary_stewardship.pptx architecting planetary stewardship"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Planetary_Stewardship.pptx" target="_blank" rel="noopener">Architecting Planetary Stewardship</a><small>PPTX · 21.5 MB</small></li>
+<li class="item" data-search="architecting_responsibility.pdf architecting responsibility"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_Responsibility.pdf" target="_blank" rel="noopener">Architecting Responsibility</a><small>PDF · 15.1 MB</small></li>
+<li class="item" data-search="architecting_the_pause.pdf architecting the pause"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_the_Pause.pdf" target="_blank" rel="noopener">Architecting the Pause</a><small>PDF · 16.4 MB</small></li>
+<li class="item" data-search="architecting_the_sacred_pause.pdf architecting the sacred pause"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecting_the_Sacred_Pause.pdf" target="_blank" rel="noopener">Architecting the Sacred Pause</a><small>PDF · 12.7 MB</small></li>
+<li class="item" data-search="architectural_accountability.pdf architectural accountability"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architectural_Accountability.pdf" target="_blank" rel="noopener">Architectural Accountability</a><small>PDF · 21.3 MB</small></li>
+<li class="item" data-search="architectural_restraint.pdf architectural restraint"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architectural_Restraint.pdf" target="_blank" rel="noopener">Architectural Restraint</a><small>PDF · 19.9 MB</small></li>
+<li class="item" data-search="architectural_sovereignty.pdf architectural sovereignty"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architectural_Sovereignty.pdf" target="_blank" rel="noopener">Architectural Sovereignty</a><small>PDF · 16.4 MB</small></li>
+<li class="item" data-search="architecture_of_conscience (2).pdf architecture of conscience (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecture_of_Conscience%20(2).pdf" target="_blank" rel="noopener">Architecture of Conscience (copy)</a><small>PDF · 14.0 MB</small></li>
+<li class="item" data-search="architecture_of_conscience (3).pdf architecture of conscience (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecture_of_Conscience%20(3).pdf" target="_blank" rel="noopener">Architecture of Conscience (copy)</a><small>PDF · 17.7 MB</small></li>
+<li class="item" data-search="architecture_of_conscience.pdf architecture of conscience"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecture_of_Conscience.pdf" target="_blank" rel="noopener">Architecture of Conscience</a><small>PDF · 11.7 MB</small></li>
+<li class="item" data-search="architecture_of_hesitation (2).pdf architecture of hesitation (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecture_of_Hesitation%20(2).pdf" target="_blank" rel="noopener">Architecture of Hesitation (copy)</a><small>PDF · 19.8 MB</small></li>
+<li class="item" data-search="architecture_of_hesitation.pdf architecture of hesitation"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecture_of_Hesitation.pdf" target="_blank" rel="noopener">Architecture of Hesitation</a><small>PDF · 14.8 MB</small></li>
+<li class="item" data-search="architecture_of_hesitation.pptx architecture of hesitation"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecture_of_Hesitation.pptx" target="_blank" rel="noopener">Architecture of Hesitation</a><small>PPTX · 22.2 MB</small></li>
+<li class="item" data-search="architecture_of_legacy.pdf architecture of legacy"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecture_of_Legacy.pdf" target="_blank" rel="noopener">Architecture of Legacy</a><small>PDF · 12.2 MB</small></li>
+<li class="item" data-search="architecture_of_restraint.pdf architecture of restraint"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Architecture_of_Restraint.pdf" target="_blank" rel="noopener">Architecture of Restraint</a><small>PDF · 14.2 MB</small></li>
+<li class="item" data-search="assured_governance_architecture (2).pdf assured governance architecture (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Assured_Governance_Architecture%20(2).pdf" target="_blank" rel="noopener">Assured Governance Architecture (copy)</a><small>PDF · 23.0 MB</small></li>
+<li class="item" data-search="assured_governance_architecture (3).pdf assured governance architecture (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Assured_Governance_Architecture%20(3).pdf" target="_blank" rel="noopener">Assured Governance Architecture (copy)</a><small>PDF · 17.4 MB</small></li>
+<li class="item" data-search="assured_governance_architecture (4).pdf assured governance architecture (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Assured_Governance_Architecture%20(4).pdf" target="_blank" rel="noopener">Assured Governance Architecture (copy)</a><small>PDF · 18.8 MB</small></li>
+<li class="item" data-search="assured_governance_architecture-1.pptx assured governance architecture-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Assured_Governance_Architecture-1.pptx" target="_blank" rel="noopener">Assured Governance Architecture-1</a><small>PPTX · 16.3 MB</small></li>
+<li class="item" data-search="assured_governance_architecture-2.pptx assured governance architecture-2"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Assured_Governance_Architecture-2.pptx" target="_blank" rel="noopener">Assured Governance Architecture-2</a><small>PPTX · 18.4 MB</small></li>
+<li class="item" data-search="assured_governance_architecture.pdf assured governance architecture"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Assured_Governance_Architecture.pdf" target="_blank" rel="noopener">Assured Governance Architecture</a><small>PDF · 14.8 MB</small></li>
+<li class="item" data-search="assured_governance_architecture.pptx assured governance architecture"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Assured_Governance_Architecture.pptx" target="_blank" rel="noopener">Assured Governance Architecture</a><small>PPTX · 29.7 MB</small></li>
+<li class="item" data-search="building_while_time_is_visible.pdf building while time is visible"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Building_While_Time_Is_Visible.pdf" target="_blank" rel="noopener">Building While Time Is Visible</a><small>PDF · 19.2 MB</small></li>
+<li class="item" data-search="constitutional_ai_runtime_enforcement.pptx constitutional ai runtime enforcement"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Constitutional_AI_Runtime_Enforcement.pptx" target="_blank" rel="noopener">Constitutional AI Runtime Enforcement</a><small>PPTX · 16.9 MB</small></li>
+<li class="item" data-search="constitutional_silicon (2).pptx constitutional silicon (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Constitutional_Silicon%20(2).pptx" target="_blank" rel="noopener">Constitutional Silicon (copy)</a><small>PPTX · 23.6 MB</small></li>
+<li class="item" data-search="constitutional_silicon-1.pptx constitutional silicon-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Constitutional_Silicon-1.pptx" target="_blank" rel="noopener">Constitutional Silicon-1</a><small>PPTX · 23.6 MB</small></li>
+<li class="item" data-search="constitutional_silicon.pdf constitutional silicon"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Constitutional_Silicon.pdf" target="_blank" rel="noopener">Constitutional Silicon</a><small>PDF · 22.6 MB</small></li>
+<li class="item" data-search="constitutional_silicon.pptx constitutional silicon"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Constitutional_Silicon.pptx" target="_blank" rel="noopener">Constitutional Silicon</a><small>PPTX · 15.1 MB</small></li>
+<li class="item" data-search="drafting_the_sacred_zero.pdf drafting the sacred zero"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Drafting_the_Sacred_Zero.pdf" target="_blank" rel="noopener">Drafting the Sacred Zero</a><small>PDF · 17.1 MB</small></li>
+<li class="item" data-search="from_binary_illusion_to_ternary_reality.pptx from binary illusion to ternary reality"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/From_Binary_Illusion_to_Ternary_Reality.pptx" target="_blank" rel="noopener">From Binary Illusion to Ternary Reality</a><small>PPTX · 22.4 MB</small></li>
+<li class="item" data-search="glass_house_architecture.pptx glass house architecture"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Glass_House_Architecture.pptx" target="_blank" rel="noopener">Glass House Architecture</a><small>PPTX · 19.0 MB</small></li>
+<li class="item" data-search="governance_to_silicon.pptx governance to silicon"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Governance_to_Silicon.pptx" target="_blank" rel="noopener">Governance to Silicon</a><small>PPTX · 24.2 MB</small></li>
+<li class="item" data-search="hardened_ai_gateways.pdf hardened ai gateways"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Hardened_AI_Gateways.pdf" target="_blank" rel="noopener">Hardened AI Gateways</a><small>PDF · 22.1 MB</small></li>
+<li class="item" data-search="hardware_enforced_ternary_governance-1.pptx hardware enforced ternary governance-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Hardware_Enforced_Ternary_Governance-1.pptx" target="_blank" rel="noopener">Hardware Enforced Ternary Governance-1</a><small>PPTX · 24.8 MB</small></li>
+<li class="item" data-search="hardware_enforced_ternary_governance.pptx hardware enforced ternary governance"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Hardware_Enforced_Ternary_Governance.pptx" target="_blank" rel="noopener">Hardware Enforced Ternary Governance</a><small>PPTX · 24.8 MB</small></li>
+<li class="item" data-search="hardware-enforced_epistemic_hold.pptx_(2).pptx hardware-enforced epistemic hold.pptx (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Hardware-Enforced_Epistemic_Hold.pptx_(2).pptx" target="_blank" rel="noopener">Hardware-Enforced Epistemic Hold.pptx (copy)</a><small>PPTX · 24.0 MB</small></li>
+<li class="item" data-search="hardwired_accountability-1.pdf hardwired accountability-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Hardwired_Accountability-1.pdf" target="_blank" rel="noopener">Hardwired Accountability-1</a><small>PDF · 20.6 MB</small></li>
+<li class="item" data-search="hardwired_accountability.pdf hardwired accountability"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Hardwired_Accountability.pdf" target="_blank" rel="noopener">Hardwired Accountability</a><small>PDF · 18.6 MB</small></li>
+<li class="item" data-search="hardwired_ai_accountability.pdf hardwired ai accountability"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Hardwired_AI_Accountability.pdf" target="_blank" rel="noopener">Hardwired AI Accountability</a><small>PDF · 18.9 MB</small></li>
+<li class="item" data-search="hardwired_ethics-1.pdf hardwired ethics-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Hardwired_Ethics-1.pdf" target="_blank" rel="noopener">Hardwired Ethics-1</a><small>PDF · 19.4 MB</small></li>
+<li class="item" data-search="hardwired_ethics.pdf hardwired ethics"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Hardwired_Ethics.pdf" target="_blank" rel="noopener">Hardwired Ethics</a><small>PDF · 20.5 MB</small></li>
+<li class="item" data-search="hardwiring_accountability.pdf hardwiring accountability"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Hardwiring_Accountability.pdf" target="_blank" rel="noopener">Hardwiring Accountability</a><small>PDF · 19.7 MB</small></li>
+<li class="item" data-search="hardwiring_planetary_defense-1.pdf hardwiring planetary defense-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Hardwiring_Planetary_Defense-1.pdf" target="_blank" rel="noopener">Hardwiring Planetary Defense-1</a><small>PDF · 19.4 MB</small></li>
+<li class="item" data-search="hardwiring_planetary_defense.pdf hardwiring planetary defense"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Hardwiring_Planetary_Defense.pdf" target="_blank" rel="noopener">Hardwiring Planetary Defense</a><small>PDF · 24.5 MB</small></li>
+<li class="item" data-search="hardwiring_planetary_protection.pdf hardwiring planetary protection"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Hardwiring_Planetary_Protection.pdf" target="_blank" rel="noopener">Hardwiring Planetary Protection</a><small>PDF · 19.8 MB</small></li>
+<li class="item" data-search="load_bearing_ai.pdf load bearing ai"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Load_Bearing_AI.pdf" target="_blank" rel="noopener">Load Bearing AI</a><small>PDF · 20.4 MB</small></li>
+<li class="item" data-search="physics_enforced_governance.pptx physics enforced governance"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Physics_Enforced_Governance.pptx" target="_blank" rel="noopener">Physics Enforced Governance</a><small>PPTX · 22.4 MB</small></li>
+<li class="item" data-search="sacred_ai_architecture.pdf sacred ai architecture"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Sacred_AI_Architecture.pdf" target="_blank" rel="noopener">Sacred AI Architecture</a><small>PDF · 20.8 MB</small></li>
+<li class="item" data-search="silicon_conscience.pdf silicon conscience"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Silicon_Conscience.pdf" target="_blank" rel="noopener">Silicon Conscience</a><small>PDF · 21.8 MB</small></li>
+<li class="item" data-search="silicon_constitutionalism.pdf silicon constitutionalism"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Silicon_Constitutionalism.pdf" target="_blank" rel="noopener">Silicon Constitutionalism</a><small>PDF · 17.3 MB</small></li>
+<li class="item" data-search="silicon_constitutionalism.pptx silicon constitutionalism"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Silicon_Constitutionalism.pptx" target="_blank" rel="noopener">Silicon Constitutionalism</a><small>PPTX · 18.9 MB</small></li>
+<li class="item" data-search="silicon_restraint.pptx silicon restraint"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Silicon_Restraint.pptx" target="_blank" rel="noopener">Silicon Restraint</a><small>PPTX · 24.7 MB</small></li>
+<li class="item" data-search="sovereign_ai_governance.pdf sovereign ai governance"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Sovereign_AI_Governance.pdf" target="_blank" rel="noopener">Sovereign AI Governance</a><small>PDF · 19.9 MB</small></li>
+<li class="item" data-search="sovereign_architectural_governance.pdf sovereign architectural governance"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Sovereign_Architectural_Governance.pdf" target="_blank" rel="noopener">Sovereign Architectural Governance</a><small>PDF · 17.1 MB</small></li>
+<li class="item" data-search="sovereign_governance_architecture (2).pdf sovereign governance architecture (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Sovereign_Governance_Architecture%20(2).pdf" target="_blank" rel="noopener">Sovereign Governance Architecture (copy)</a><small>PDF · 20.4 MB</small></li>
+<li class="item" data-search="sovereign_governance_architecture.pdf sovereign governance architecture"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Sovereign_Governance_Architecture.pdf" target="_blank" rel="noopener">Sovereign Governance Architecture</a><small>PDF · 23.1 MB</small></li>
+<li class="item" data-search="sovereign_governance_architecture.pptx sovereign governance architecture"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Sovereign_Governance_Architecture.pptx" target="_blank" rel="noopener">Sovereign Governance Architecture</a><small>PPTX · 20.9 MB</small></li>
+<li class="item" data-search="sovereign_silicon_governance-1.pdf sovereign silicon governance-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Sovereign_Silicon_Governance-1.pdf" target="_blank" rel="noopener">Sovereign Silicon Governance-1</a><small>PDF · 19.1 MB</small></li>
+<li class="item" data-search="sovereign_ternary_architecture (2).pdf sovereign ternary architecture (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Sovereign_Ternary_Architecture%20(2).pdf" target="_blank" rel="noopener">Sovereign Ternary Architecture (copy)</a><small>PDF · 21.3 MB</small></li>
+<li class="item" data-search="sovereign_ternary_architecture (3).pdf sovereign ternary architecture (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Sovereign_Ternary_Architecture%20(3).pdf" target="_blank" rel="noopener">Sovereign Ternary Architecture (copy)</a><small>PDF · 21.8 MB</small></li>
+<li class="item" data-search="sovereign_ternary_architecture_(2).pptx sovereign ternary architecture (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Sovereign_Ternary_Architecture_(2).pptx" target="_blank" rel="noopener">Sovereign Ternary Architecture (copy)</a><small>PPTX · 21.7 MB</small></li>
+<li class="item" data-search="sovereign_ternary_architecture-1.pdf sovereign ternary architecture-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Sovereign_Ternary_Architecture-1.pdf" target="_blank" rel="noopener">Sovereign Ternary Architecture-1</a><small>PDF · 25.6 MB</small></li>
+<li class="item" data-search="sovereign_ternary_architecture.pdf sovereign ternary architecture"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Sovereign_Ternary_Architecture.pdf" target="_blank" rel="noopener">Sovereign Ternary Architecture</a><small>PDF · 14.8 MB</small></li>
+<li class="item" data-search="sovereign_ternary_governance.pdf sovereign ternary governance"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Sovereign_Ternary_Governance.pdf" target="_blank" rel="noopener">Sovereign Ternary Governance</a><small>PDF · 19.0 MB</small></li>
+<li class="item" data-search="sovereign_ternary_logic.pptx sovereign ternary logic"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Sovereign_Ternary_Logic.pptx" target="_blank" rel="noopener">Sovereign Ternary Logic</a><small>PPTX · 17.6 MB</small></li>
+<li class="item" data-search="ternary_ai_governance.pdf ternary ai governance"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_AI_Governance.pdf" target="_blank" rel="noopener">Ternary AI Governance</a><small>PDF · 20.5 MB</small></li>
+<li class="item" data-search="ternary_ai_governance.pptx ternary ai governance"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_AI_Governance.pptx" target="_blank" rel="noopener">Ternary AI Governance</a><small>PPTX · 23.5 MB</small></li>
+<li class="item" data-search="ternary_aml_architecture.pptx ternary aml architecture"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_AML_Architecture.pptx" target="_blank" rel="noopener">Ternary AML Architecture</a><small>PPTX · 13.4 MB</small></li>
+<li class="item" data-search="ternary_governance_architecture (2).pdf ternary governance architecture (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Governance_Architecture%20(2).pdf" target="_blank" rel="noopener">Ternary Governance Architecture (copy)</a><small>PDF · 15.2 MB</small></li>
+<li class="item" data-search="ternary_governance_architecture.pdf ternary governance architecture"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Governance_Architecture.pdf" target="_blank" rel="noopener">Ternary Governance Architecture</a><small>PDF · 16.0 MB</small></li>
+<li class="item" data-search="ternary_logic_aml_architecture.pptx ternary logic aml architecture"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Logic_AML_Architecture.pptx" target="_blank" rel="noopener">Ternary Logic AML Architecture</a><small>PPTX · 20.9 MB</small></li>
+<li class="item" data-search="ternary_logic_architecture (2).pdf ternary logic architecture (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Logic_Architecture%20(2).pdf" target="_blank" rel="noopener">Ternary Logic Architecture (copy)</a><small>PDF · 15.4 MB</small></li>
+<li class="item" data-search="ternary_logic_architecture (3).pdf ternary logic architecture (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Logic_Architecture%20(3).pdf" target="_blank" rel="noopener">Ternary Logic Architecture (copy)</a><small>PDF · 8.7 MB</small></li>
+<li class="item" data-search="ternary_logic_architecture (4).pdf ternary logic architecture (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Logic_Architecture%20(4).pdf" target="_blank" rel="noopener">Ternary Logic Architecture (copy)</a><small>PDF · 21.5 MB</small></li>
+<li class="item" data-search="ternary_logic_architecture.pdf ternary logic architecture"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Logic_Architecture.pdf" target="_blank" rel="noopener">Ternary Logic Architecture</a><small>PDF · 25.1 MB</small></li>
+<li class="item" data-search="ternary_logic_blueprint.pdf ternary logic blueprint"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Logic_Blueprint.pdf" target="_blank" rel="noopener">Ternary Logic Blueprint</a><small>PDF · 20.0 MB</small></li>
+<li class="item" data-search="ternary_logic_governance.pdf ternary logic governance"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Logic_Governance.pdf" target="_blank" rel="noopener">Ternary Logic Governance</a><small>PDF · 16.2 MB</small></li>
+<li class="item" data-search="ternary_logic_governance.pptx ternary logic governance"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Logic_Governance.pptx" target="_blank" rel="noopener">Ternary Logic Governance</a><small>PPTX · 23.1 MB</small></li>
+<li class="item" data-search="ternary_logic_hardware_governance.pptx ternary logic hardware governance"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Logic_Hardware_Governance.pptx" target="_blank" rel="noopener">Ternary Logic Hardware Governance</a><small>PPTX · 20.3 MB</small></li>
+<li class="item" data-search="ternary_logic_structural_aml.pptx ternary logic structural aml"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Logic_Structural_AML.pptx" target="_blank" rel="noopener">Ternary Logic Structural AML</a><small>PPTX · 17.9 MB</small></li>
+<li class="item" data-search="ternary_logic.pptx ternary logic"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Logic.pptx" target="_blank" rel="noopener">Ternary Logic</a><small>PPTX · 39.4 MB</small></li>
+<li class="item" data-search="ternary_moral_anatomy.pdf ternary moral anatomy"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Anatomy.pdf" target="_blank" rel="noopener">Ternary Moral Anatomy</a><small>PDF · 16.3 MB</small></li>
+<li class="item" data-search="ternary_moral_anatomy.pptx ternary moral anatomy"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Anatomy.pptx" target="_blank" rel="noopener">Ternary Moral Anatomy</a><small>PPTX · 18.9 MB</small></li>
+<li class="item" data-search="ternary_moral_architecture.pdf ternary moral architecture"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Architecture.pdf" target="_blank" rel="noopener">Ternary Moral Architecture</a><small>PDF · 16.2 MB</small></li>
+<li class="item" data-search="ternary_moral_logic (2).pdf ternary moral logic (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Logic%20(2).pdf" target="_blank" rel="noopener">Ternary Moral Logic (copy)</a><small>PDF · 22.5 MB</small></li>
+<li class="item" data-search="ternary_moral_logic (2).pptx ternary moral logic (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Logic%20(2).pptx" target="_blank" rel="noopener">Ternary Moral Logic (copy)</a><small>PPTX · 14.1 MB</small></li>
+<li class="item" data-search="ternary_moral_logic (3).pdf ternary moral logic (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Logic%20(3).pdf" target="_blank" rel="noopener">Ternary Moral Logic (copy)</a><small>PDF · 22.4 MB</small></li>
+<li class="item" data-search="ternary_moral_logic (4).pdf ternary moral logic (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Logic%20(4).pdf" target="_blank" rel="noopener">Ternary Moral Logic (copy)</a><small>PDF · 22.6 MB</small></li>
+<li class="item" data-search="ternary_moral_logic (5).pdf ternary moral logic (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/TERNARY_MORAL_LOGIC%20(5).pdf" target="_blank" rel="noopener">TERNARY MORAL LOGIC (copy)</a><small>PDF · 19.3 MB</small></li>
+<li class="item" data-search="ternary_moral_logic (6).pdf ternary moral logic (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Logic%20(6).pdf" target="_blank" rel="noopener">Ternary Moral Logic (copy)</a><small>PDF · 17.8 MB</small></li>
+<li class="item" data-search="ternary_moral_logic (7).pdf ternary moral logic (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Logic%20(7).pdf" target="_blank" rel="noopener">Ternary Moral Logic (copy)</a><small>PDF · 20.6 MB</small></li>
+<li class="item" data-search="ternary_moral_logic_architecture (2).pdf ternary moral logic architecture (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Logic_Architecture%20(2).pdf" target="_blank" rel="noopener">Ternary Moral Logic Architecture (copy)</a><small>PDF · 24.3 MB</small></li>
+<li class="item" data-search="ternary_moral_logic_architecture.pdf ternary moral logic architecture"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Logic_Architecture.pdf" target="_blank" rel="noopener">Ternary Moral Logic Architecture</a><small>PDF · 20.6 MB</small></li>
+<li class="item" data-search="ternary_moral_logic_architecture.pptx ternary moral logic architecture"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Logic_Architecture.pptx" target="_blank" rel="noopener">Ternary Moral Logic Architecture</a><small>PPTX · 26.2 MB</small></li>
+<li class="item" data-search="ternary_moral_logic-1 (2).pdf ternary moral logic-1 (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Logic-1%20(2).pdf" target="_blank" rel="noopener">Ternary Moral Logic-1 (copy)</a><small>PDF · 17.3 MB</small></li>
+<li class="item" data-search="ternary_moral_logic-1.pdf ternary moral logic-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Logic-1.pdf" target="_blank" rel="noopener">Ternary Moral Logic-1</a><small>PDF · 19.6 MB</small></li>
+<li class="item" data-search="ternary_moral_logic-1.pptx ternary moral logic-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Logic-1.pptx" target="_blank" rel="noopener">Ternary Moral Logic-1</a><small>PPTX · 22.6 MB</small></li>
+<li class="item" data-search="ternary_moral_logic.pdf ternary moral logic"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Logic.pdf" target="_blank" rel="noopener">Ternary Moral Logic</a><small>PDF · 22.1 MB</small></li>
+<li class="item" data-search="ternary_moral_logic.pptx ternary moral logic"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Ternary_Moral_Logic.pptx" target="_blank" rel="noopener">Ternary Moral Logic</a><small>PPTX · 25.8 MB</small></li>
+<li class="item" data-search="the architecture of assured governance for global economic systems.pdf the architecture of assured governance for global economic systems"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The%20Architecture%20Of%20Assured%20Governance%20for%20Global%20Economic%20Systems.pdf" target="_blank" rel="noopener">The Architecture Of Assured Governance for Global Economic Systems</a><small>PDF · 1.6 MB</small></li>
+<li class="item" data-search="the_50_year_ai_governance_blueprint.pptx the 50 year ai governance blueprint"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_50_Year_AI_Governance_Blueprint.pptx" target="_blank" rel="noopener">The 50 Year AI Governance Blueprint</a><small>PPTX · 17.5 MB</small></li>
+<li class="item" data-search="the_accountability_horizon.pptx the accountability horizon"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Accountability_Horizon.pptx" target="_blank" rel="noopener">The Accountability Horizon</a><small>PPTX · 12.4 MB</small></li>
+<li class="item" data-search="the_architect_of_conscience (2).pdf the architect of conscience (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architect_of_Conscience%20(2).pdf" target="_blank" rel="noopener">The Architect of Conscience (copy)</a><small>PDF · 22.2 MB</small></li>
+<li class="item" data-search="the_architect_of_conscience.pdf the architect of conscience"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architect_of_Conscience.pdf" target="_blank" rel="noopener">The Architect of Conscience</a><small>PDF · 17.4 MB</small></li>
+<li class="item" data-search="the_architect_of_eternity-1.pdf the architect of eternity-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architect_of_Eternity-1.pdf" target="_blank" rel="noopener">The Architect of Eternity-1</a><small>PDF · 18.7 MB</small></li>
+<li class="item" data-search="the_architect_of_eternity.pdf the architect of eternity"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architect_of_Eternity.pdf" target="_blank" rel="noopener">The Architect of Eternity</a><small>PDF · 18.3 MB</small></li>
+<li class="item" data-search="the_architect_of_hesitation (2).pdf the architect of hesitation (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architect_of_Hesitation%20(2).pdf" target="_blank" rel="noopener">The Architect of Hesitation (copy)</a><small>PDF · 15.6 MB</small></li>
+<li class="item" data-search="the_architect_of_hesitation (3).pdf the architect of hesitation (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architect_of_Hesitation%20(3).pdf" target="_blank" rel="noopener">The Architect of Hesitation (copy)</a><small>PDF · 15.6 MB</small></li>
+<li class="item" data-search="the_architect_of_hesitation.pdf the architect of hesitation"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architect_of_Hesitation.pdf" target="_blank" rel="noopener">The Architect of Hesitation</a><small>PDF · 19.8 MB</small></li>
+<li class="item" data-search="the_architectural_ledger.pptx the architectural ledger"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architectural_Ledger.pptx" target="_blank" rel="noopener">The Architectural Ledger</a><small>PPTX · 17.2 MB</small></li>
+<li class="item" data-search="the_architecture_of_accountability (2).pdf the architecture of accountability (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Accountability%20(2).pdf" target="_blank" rel="noopener">The Architecture of Accountability (copy)</a><small>PDF · 20.4 MB</small></li>
+<li class="item" data-search="the_architecture_of_accountability (2).pptx the architecture of accountability (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Accountability%20(2).pptx" target="_blank" rel="noopener">The Architecture of Accountability (copy)</a><small>PPTX · 23.8 MB</small></li>
+<li class="item" data-search="the_architecture_of_accountability.pdf the architecture of accountability"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Accountability.pdf" target="_blank" rel="noopener">The Architecture of Accountability</a><small>PDF · 17.1 MB</small></li>
+<li class="item" data-search="the_architecture_of_accountability.pptx the architecture of accountability"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Accountability.pptx" target="_blank" rel="noopener">The Architecture of Accountability</a><small>PPTX · 22.1 MB</small></li>
+<li class="item" data-search="the_architecture_of_assured_governance (2).pdf the architecture of assured governance (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Assured_Governance%20(2).pdf" target="_blank" rel="noopener">The Architecture of Assured Governance (copy)</a><small>PDF · 15.9 MB</small></li>
+<li class="item" data-search="the_architecture_of_assured_governance (3).pdf the architecture of assured governance (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Assured_Governance%20(3).pdf" target="_blank" rel="noopener">The Architecture of Assured Governance (copy)</a><small>PDF · 20.6 MB</small></li>
+<li class="item" data-search="the_architecture_of_assured_governance.pdf the architecture of assured governance"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Assured_Governance.pdf" target="_blank" rel="noopener">The Architecture of Assured Governance</a><small>PDF · 18.6 MB</small></li>
+<li class="item" data-search="the_architecture_of_assured_governance.pptx the architecture of assured governance"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Assured_Governance.pptx" target="_blank" rel="noopener">The Architecture of Assured Governance</a><small>PPTX · 23.5 MB</small></li>
+<li class="item" data-search="the_architecture_of_conscience (2).pdf the architecture of conscience (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Conscience%20(2).pdf" target="_blank" rel="noopener">The Architecture of Conscience (copy)</a><small>PDF · 18.4 MB</small></li>
+<li class="item" data-search="the_architecture_of_conscience (3).pdf the architecture of conscience (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Conscience%20(3).pdf" target="_blank" rel="noopener">The Architecture of Conscience (copy)</a><small>PDF · 20.0 MB</small></li>
+<li class="item" data-search="the_architecture_of_conscience (4).pdf the architecture of conscience (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Conscience%20(4).pdf" target="_blank" rel="noopener">The Architecture of Conscience (copy)</a><small>PDF · 14.6 MB</small></li>
+<li class="item" data-search="the_architecture_of_conscience_(2).pptx the architecture of conscience (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Conscience_(2).pptx" target="_blank" rel="noopener">The Architecture of Conscience (copy)</a><small>PPTX · 23.6 MB</small></li>
+<li class="item" data-search="the_architecture_of_conscience_(3).pptx the architecture of conscience (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Conscience_(3).pptx" target="_blank" rel="noopener">The Architecture of Conscience (copy)</a><small>PPTX · 23.2 MB</small></li>
+<li class="item" data-search="the_architecture_of_conscience-1 (2).pptx the architecture of conscience-1 (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Conscience-1%20(2).pptx" target="_blank" rel="noopener">The Architecture of Conscience-1 (copy)</a><small>PPTX · 19.6 MB</small></li>
+<li class="item" data-search="the_architecture_of_conscience-1.pptx the architecture of conscience-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Conscience-1.pptx" target="_blank" rel="noopener">The Architecture of Conscience-1</a><small>PPTX · 23.6 MB</small></li>
+<li class="item" data-search="the_architecture_of_conscience-2 (2).pptx the architecture of conscience-2 (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Conscience-2%20(2).pptx" target="_blank" rel="noopener">The Architecture of Conscience-2 (copy)</a><small>PPTX · 19.4 MB</small></li>
+<li class="item" data-search="the_architecture_of_conscience-2.pptx the architecture of conscience-2"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Conscience-2.pptx" target="_blank" rel="noopener">The Architecture of Conscience-2</a><small>PPTX · 24.2 MB</small></li>
+<li class="item" data-search="the_architecture_of_conscience-3.pptx the architecture of conscience-3"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Conscience-3.pptx" target="_blank" rel="noopener">The Architecture of Conscience-3</a><small>PPTX · 22.4 MB</small></li>
+<li class="item" data-search="the_architecture_of_conscience-4.pptx the architecture of conscience-4"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Conscience-4.pptx" target="_blank" rel="noopener">The Architecture of Conscience-4</a><small>PPTX · 23.8 MB</small></li>
+<li class="item" data-search="the_architecture_of_conscience.pdf the architecture of conscience"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Conscience.pdf" target="_blank" rel="noopener">The Architecture of Conscience</a><small>PDF · 20.4 MB</small></li>
+<li class="item" data-search="the_architecture_of_continuity.pdf the architecture of continuity"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Continuity.pdf" target="_blank" rel="noopener">The Architecture of Continuity</a><small>PDF · 13.8 MB</small></li>
+<li class="item" data-search="the_architecture_of_doubt.pdf the architecture of doubt"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Doubt.pdf" target="_blank" rel="noopener">The Architecture of Doubt</a><small>PDF · 14.9 MB</small></li>
+<li class="item" data-search="the_architecture_of_eternity.pdf the architecture of eternity"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Eternity.pdf" target="_blank" rel="noopener">The Architecture of Eternity</a><small>PDF · 16.7 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation (2).pdf the architecture of hesitation (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation%20(2).pdf" target="_blank" rel="noopener">The Architecture of Hesitation (copy)</a><small>PDF · 27.8 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation (2).pptx the architecture of hesitation (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation%20(2).pptx" target="_blank" rel="noopener">The Architecture of Hesitation (copy)</a><small>PPTX · 14.5 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation (3).pdf the architecture of hesitation (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation%20(3).pdf" target="_blank" rel="noopener">The Architecture of Hesitation (copy)</a><small>PDF · 21.9 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation (4).pdf the architecture of hesitation (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation%20(4).pdf" target="_blank" rel="noopener">The Architecture of Hesitation (copy)</a><small>PDF · 17.9 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation (5).pdf the architecture of hesitation (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation%20(5).pdf" target="_blank" rel="noopener">The Architecture of Hesitation (copy)</a><small>PDF · 17.9 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation (6).pdf the architecture of hesitation (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation%20(6).pdf" target="_blank" rel="noopener">The Architecture of Hesitation (copy)</a><small>PDF · 21.1 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation (7).pdf the architecture of hesitation (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation%20(7).pdf" target="_blank" rel="noopener">The Architecture of Hesitation (copy)</a><small>PDF · 13.3 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation (8).pdf the architecture of hesitation (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation%20(8).pdf" target="_blank" rel="noopener">The Architecture of Hesitation (copy)</a><small>PDF · 21.6 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation_(2).pdf the architecture of hesitation (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation_(2).pdf" target="_blank" rel="noopener">The Architecture of Hesitation (copy)</a><small>PDF · 18.8 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation-1 (2).pdf the architecture of hesitation-1 (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation-1%20(2).pdf" target="_blank" rel="noopener">The Architecture of Hesitation-1 (copy)</a><small>PDF · 16.0 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation-1 (3).pdf the architecture of hesitation-1 (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation-1%20(3).pdf" target="_blank" rel="noopener">The Architecture of Hesitation-1 (copy)</a><small>PDF · 17.7 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation-1 (4).pdf the architecture of hesitation-1 (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation-1%20(4).pdf" target="_blank" rel="noopener">The Architecture of Hesitation-1 (copy)</a><small>PDF · 19.1 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation-1 (5).pdf the architecture of hesitation-1 (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation-1%20(5).pdf" target="_blank" rel="noopener">The Architecture of Hesitation-1 (copy)</a><small>PDF · 20.2 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation-1.pdf the architecture of hesitation-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation-1.pdf" target="_blank" rel="noopener">The Architecture of Hesitation-1</a><small>PDF · 19.4 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation-1.pptx the architecture of hesitation-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation-1.pptx" target="_blank" rel="noopener">The Architecture of Hesitation-1</a><small>PPTX · 16.5 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation-2 (2).pdf the architecture of hesitation-2 (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation-2%20(2).pdf" target="_blank" rel="noopener">The Architecture of Hesitation-2 (copy)</a><small>PDF · 22.9 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation-2.pdf the architecture of hesitation-2"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation-2.pdf" target="_blank" rel="noopener">The Architecture of Hesitation-2</a><small>PDF · 21.0 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation-2.pptx the architecture of hesitation-2"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation-2.pptx" target="_blank" rel="noopener">The Architecture of Hesitation-2</a><small>PPTX · 25.2 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation-3 (2).pdf the architecture of hesitation-3 (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation-3%20(2).pdf" target="_blank" rel="noopener">The Architecture of Hesitation-3 (copy)</a><small>PDF · 20.6 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation-3.pdf the architecture of hesitation-3"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation-3.pdf" target="_blank" rel="noopener">The Architecture of Hesitation-3</a><small>PDF · 16.2 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation-3.pptx the architecture of hesitation-3"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation-3.pptx" target="_blank" rel="noopener">The Architecture of Hesitation-3</a><small>PPTX · 24.0 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation-4.pdf the architecture of hesitation-4"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation-4.pdf" target="_blank" rel="noopener">The Architecture of Hesitation-4</a><small>PDF · 20.8 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation.pdf the architecture of hesitation"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation.pdf" target="_blank" rel="noopener">The Architecture of Hesitation</a><small>PDF · 19.7 MB</small></li>
+<li class="item" data-search="the_architecture_of_hesitation.pptx the architecture of hesitation"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Hesitation.pptx" target="_blank" rel="noopener">The Architecture of Hesitation</a><small>PPTX · 23.4 MB</small></li>
+<li class="item" data-search="the_architecture_of_partnership.pptx the architecture of partnership"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Partnership.pptx" target="_blank" rel="noopener">The Architecture of Partnership</a><small>PPTX · 19.4 MB</small></li>
+<li class="item" data-search="the_architecture_of_proof.pdf the architecture of proof"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Proof.pdf" target="_blank" rel="noopener">The Architecture of Proof</a><small>PDF · 23.2 MB</small></li>
+<li class="item" data-search="the_architecture_of_responsibility.pdf the architecture of responsibility"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Responsibility.pdf" target="_blank" rel="noopener">The Architecture of Responsibility</a><small>PDF · 20.4 MB</small></li>
+<li class="item" data-search="the_architecture_of_restraint (2).pdf the architecture of restraint (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Restraint%20(2).pdf" target="_blank" rel="noopener">The Architecture of Restraint (copy)</a><small>PDF · 24.2 MB</small></li>
+<li class="item" data-search="the_architecture_of_restraint (3).pdf the architecture of restraint (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Restraint%20(3).pdf" target="_blank" rel="noopener">The Architecture of Restraint (copy)</a><small>PDF · 17.1 MB</small></li>
+<li class="item" data-search="the_architecture_of_restraint-1 (2).pdf the architecture of restraint-1 (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Restraint-1%20(2).pdf" target="_blank" rel="noopener">The Architecture of Restraint-1 (copy)</a><small>PDF · 20.9 MB</small></li>
+<li class="item" data-search="the_architecture_of_restraint-1.pdf the architecture of restraint-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Restraint-1.pdf" target="_blank" rel="noopener">The Architecture of Restraint-1</a><small>PDF · 19.5 MB</small></li>
+<li class="item" data-search="the_architecture_of_restraint-2 (2).pdf the architecture of restraint-2 (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Restraint-2%20(2).pdf" target="_blank" rel="noopener">The Architecture of Restraint-2 (copy)</a><small>PDF · 22.9 MB</small></li>
+<li class="item" data-search="the_architecture_of_restraint-2.pdf the architecture of restraint-2"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Restraint-2.pdf" target="_blank" rel="noopener">The Architecture of Restraint-2</a><small>PDF · 16.9 MB</small></li>
+<li class="item" data-search="the_architecture_of_restraint.pdf the architecture of restraint"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Restraint.pdf" target="_blank" rel="noopener">The Architecture of Restraint</a><small>PDF · 21.5 MB</small></li>
+<li class="item" data-search="the_architecture_of_restraint.pptx the architecture of restraint"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Restraint.pptx" target="_blank" rel="noopener">The Architecture of Restraint</a><small>PPTX · 24.4 MB</small></li>
+<li class="item" data-search="the_architecture_of_wisdom.pdf the architecture of wisdom"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Architecture_of_Wisdom.pdf" target="_blank" rel="noopener">The Architecture of Wisdom</a><small>PDF · 19.0 MB</small></li>
+<li class="item" data-search="the_blueprint_of_a_conscience.pdf the blueprint of a conscience"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Blueprint_of_a_Conscience.pdf" target="_blank" rel="noopener">The Blueprint of a Conscience</a><small>PDF · 16.9 MB</small></li>
+<li class="item" data-search="the_blueprint_of_conscience.pdf the blueprint of conscience"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Blueprint_of_Conscience.pdf" target="_blank" rel="noopener">The Blueprint of Conscience</a><small>PDF · 16.8 MB</small></li>
+<li class="item" data-search="the_century_of_the_hold.pptx the century of the hold"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Century_of_the_Hold.pptx" target="_blank" rel="noopener">The Century of the Hold</a><small>PPTX · 15.2 MB</small></li>
+<li class="item" data-search="the_constitution_in_code-1.pdf the constitution in code-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Constitution_in_Code-1.pdf" target="_blank" rel="noopener">The Constitution in Code-1</a><small>PDF · 11.2 MB</small></li>
+<li class="item" data-search="the_constitution_in_code.pdf the constitution in code"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Constitution_in_Code.pdf" target="_blank" rel="noopener">The Constitution in Code</a><small>PDF · 11.8 MB</small></li>
+<li class="item" data-search="the_constitutional_blueprint.pdf the constitutional blueprint"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Constitutional_Blueprint.pdf" target="_blank" rel="noopener">The Constitutional Blueprint</a><small>PDF · 19.7 MB</small></li>
+<li class="item" data-search="the_constitutional_circuit.pdf the constitutional circuit"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Constitutional_Circuit.pdf" target="_blank" rel="noopener">The Constitutional Circuit</a><small>PDF · 19.0 MB</small></li>
+<li class="item" data-search="the_constitutional_computation_codex-1.pptx the constitutional computation codex-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Constitutional_Computation_Codex-1.pptx" target="_blank" rel="noopener">The Constitutional Computation Codex-1</a><small>PPTX · 21.1 MB</small></li>
+<li class="item" data-search="the_constitutional_computation_codex.pptx the constitutional computation codex"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Constitutional_Computation_Codex.pptx" target="_blank" rel="noopener">The Constitutional Computation Codex</a><small>PPTX · 21.1 MB</small></li>
+<li class="item" data-search="the_constitutional_substrate (2).pptx the constitutional substrate (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Constitutional_Substrate%20(2).pptx" target="_blank" rel="noopener">The Constitutional Substrate (copy)</a><small>PPTX · 18.4 MB</small></li>
+<li class="item" data-search="the_constitutional_substrate_of_automated_governance.pptx the constitutional substrate of automated governance"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Constitutional_Substrate_of_Automated_Governance.pptx" target="_blank" rel="noopener">The Constitutional Substrate of Automated Governance</a><small>PPTX · 21.8 MB</small></li>
+<li class="item" data-search="the_constitutional_substrate-1.pptx the constitutional substrate-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Constitutional_Substrate-1.pptx" target="_blank" rel="noopener">The Constitutional Substrate-1</a><small>PPTX · 16.2 MB</small></li>
+<li class="item" data-search="the_constitutional_substrate.pdf the constitutional substrate"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Constitutional_Substrate.pdf" target="_blank" rel="noopener">The Constitutional Substrate</a><small>PDF · 13.4 MB</small></li>
+<li class="item" data-search="the_constitutional_substrate.pptx the constitutional substrate"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Constitutional_Substrate.pptx" target="_blank" rel="noopener">The Constitutional Substrate</a><small>PPTX · 24.7 MB</small></li>
+<li class="item" data-search="the_dlla-tl_blueprint.pdf the dlla-tl blueprint"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_DLLA-TL_Blueprint.pdf" target="_blank" rel="noopener">The DLLA-TL Blueprint</a><small>PDF · 16.1 MB</small></li>
+<li class="item" data-search="the_earth_mandate.pdf the earth mandate"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Earth_Mandate.pdf" target="_blank" rel="noopener">The Earth Mandate</a><small>PDF · 22.5 MB</small></li>
+<li class="item" data-search="the_earth_mandate.pptx the earth mandate"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Earth_Mandate.pptx" target="_blank" rel="noopener">The Earth Mandate</a><small>PPTX · 18.3 MB</small></li>
+<li class="item" data-search="the_earth_protection_mandate.pptx the earth protection mandate"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Earth_Protection_Mandate.pptx" target="_blank" rel="noopener">The Earth Protection Mandate</a><small>PPTX · 20.0 MB</small></li>
+<li class="item" data-search="the_glass_blueprint.pdf the glass blueprint"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Glass_Blueprint.pdf" target="_blank" rel="noopener">The Glass Blueprint</a><small>PDF · 14.8 MB</small></li>
+<li class="item" data-search="the_glass_vault (2).pdf the glass vault (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Glass_Vault%20(2).pdf" target="_blank" rel="noopener">The Glass Vault (copy)</a><small>PDF · 15.1 MB</small></li>
+<li class="item" data-search="the_glass_vault (3).pdf the glass vault (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Glass_Vault%20(3).pdf" target="_blank" rel="noopener">The Glass Vault (copy)</a><small>PDF · 15.1 MB</small></li>
+<li class="item" data-search="the_glass_vault-1.pdf the glass vault-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Glass_Vault-1.pdf" target="_blank" rel="noopener">The Glass Vault-1</a><small>PDF · 19.6 MB</small></li>
+<li class="item" data-search="the_glass_vault-2.pdf the glass vault-2"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Glass_Vault-2.pdf" target="_blank" rel="noopener">The Glass Vault-2</a><small>PDF · 15.1 MB</small></li>
+<li class="item" data-search="the_glass_vault.pdf the glass vault"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Glass_Vault.pdf" target="_blank" rel="noopener">The Glass Vault</a><small>PDF · 18.4 MB</small></li>
+<li class="item" data-search="the_goukassian_promise.pdf the goukassian promise"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Goukassian_Promise.pdf" target="_blank" rel="noopener">The Goukassian Promise</a><small>PDF · 17.0 MB</small></li>
+<li class="item" data-search="the_goukassian_protocol.pdf the goukassian protocol"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Goukassian_Protocol.pdf" target="_blank" rel="noopener">The Goukassian Protocol</a><small>PDF · 26.2 MB</small></li>
+<li class="item" data-search="the_goukassian_vow_audit.pdf the goukassian vow audit"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Goukassian_Vow_Audit.pdf" target="_blank" rel="noopener">The Goukassian Vow Audit</a><small>PDF · 16.6 MB</small></li>
+<li class="item" data-search="the_hardware_of_hesitation.pptx the hardware of hesitation"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Hardware_of_Hesitation.pptx" target="_blank" rel="noopener">The Hardware of Hesitation</a><small>PPTX · 19.5 MB</small></li>
+<li class="item" data-search="the_hardware_substrate.pptx the hardware substrate"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Hardware_Substrate.pptx" target="_blank" rel="noopener">The Hardware Substrate</a><small>PPTX · 23.8 MB</small></li>
+<li class="item" data-search="the_hundred_year_constitution.pptx the hundred year constitution"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Hundred_Year_Constitution.pptx" target="_blank" rel="noopener">The Hundred Year Constitution</a><small>PPTX · 19.3 MB</small></li>
+<li class="item" data-search="the_illuminated_blueprint.pdf the illuminated blueprint"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Illuminated_Blueprint.pdf" target="_blank" rel="noopener">The Illuminated Blueprint</a><small>PDF · 17.6 MB</small></li>
+<li class="item" data-search="the_inseparable_threshold.pdf the inseparable threshold"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Inseparable_Threshold.pdf" target="_blank" rel="noopener">The Inseparable Threshold</a><small>PDF · 19.1 MB</small></li>
+<li class="item" data-search="the_janitor_of_eternity (2).pdf the janitor of eternity (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Janitor_of_Eternity%20(2).pdf" target="_blank" rel="noopener">The Janitor of Eternity (copy)</a><small>PDF · 18.1 MB</small></li>
+<li class="item" data-search="the_janitor_of_eternity_slides.pdf the janitor of eternity slides"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Janitor_of_Eternity_Slides.pdf" target="_blank" rel="noopener">The Janitor of Eternity Slides</a><small>PDF · 18.1 MB</small></li>
+<li class="item" data-search="the_janitor_of_eternity-1.pdf the janitor of eternity-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Janitor_of_Eternity-1.pdf" target="_blank" rel="noopener">The Janitor of Eternity-1</a><small>PDF · 22.6 MB</small></li>
+<li class="item" data-search="the_janitor_of_eternity.pdf the janitor of eternity"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Janitor_of_Eternity.pdf" target="_blank" rel="noopener">The Janitor of Eternity</a><small>PDF · 22.6 MB</small></li>
+<li class="item" data-search="the_living_blueprint.pdf the living blueprint"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Living_Blueprint.pdf" target="_blank" rel="noopener">The Living Blueprint</a><small>PDF · 20.0 MB</small></li>
+<li class="item" data-search="the_pause_protocol.pdf the pause protocol"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Pause_Protocol.pdf" target="_blank" rel="noopener">The Pause Protocol</a><small>PDF · 13.8 MB</small></li>
+<li class="item" data-search="the_physics_of_ai_alignment.pptx the physics of ai alignment"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Physics_of_AI_Alignment.pptx" target="_blank" rel="noopener">The Physics of AI Alignment</a><small>PPTX · 23.7 MB</small></li>
+<li class="item" data-search="the_physics_of_ai_governance.pptx the physics of ai governance"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Physics_of_AI_Governance.pptx" target="_blank" rel="noopener">The Physics of AI Governance</a><small>PPTX · 21.3 MB</small></li>
+<li class="item" data-search="the_physics_of_alignment.pptx the physics of alignment"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Physics_of_Alignment.pptx" target="_blank" rel="noopener">The Physics of Alignment</a><small>PPTX · 14.3 MB</small></li>
+<li class="item" data-search="the_physics_of_conscience (2).pptx the physics of conscience (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Physics_of_Conscience%20(2).pptx" target="_blank" rel="noopener">The Physics of Conscience (copy)</a><small>PPTX · 22.2 MB</small></li>
+<li class="item" data-search="the_physics_of_conscience.pptx the physics of conscience"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Physics_of_Conscience.pptx" target="_blank" rel="noopener">The Physics of Conscience</a><small>PPTX · 20.5 MB</small></li>
+<li class="item" data-search="the_sacred_pause.pdf the sacred pause"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Sacred_Pause.pdf" target="_blank" rel="noopener">The Sacred Pause</a><small>PDF · 18.7 MB</small></li>
+<li class="item" data-search="the_sacred_zero (2).pdf the sacred zero (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Sacred_Zero%20(2).pdf" target="_blank" rel="noopener">The Sacred Zero (copy)</a><small>PDF · 17.6 MB</small></li>
+<li class="item" data-search="the_sacred_zero_framework.pdf the sacred zero framework"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Sacred_Zero_Framework.pdf" target="_blank" rel="noopener">The Sacred Zero Framework</a><small>PDF · 14.1 MB</small></li>
+<li class="item" data-search="the_sacred_zero.pdf the sacred zero"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/THE_SACRED_ZERO.pdf" target="_blank" rel="noopener">THE SACRED ZERO</a><small>PDF · 20.4 MB</small></li>
+<li class="item" data-search="the_silicon_constitution (2).pdf the silicon constitution (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Silicon_Constitution%20(2).pdf" target="_blank" rel="noopener">The Silicon Constitution (copy)</a><small>PDF · 20.3 MB</small></li>
+<li class="item" data-search="the_silicon_constitution-1.pptx the silicon constitution-1"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Silicon_Constitution-1.pptx" target="_blank" rel="noopener">The Silicon Constitution-1</a><small>PPTX · 17.6 MB</small></li>
+<li class="item" data-search="the_silicon_constitution.pdf the silicon constitution"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Silicon_Constitution.pdf" target="_blank" rel="noopener">The Silicon Constitution</a><small>PDF · 23.1 MB</small></li>
+<li class="item" data-search="the_sovereign_blueprint.pdf the sovereign blueprint"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Sovereign_Blueprint.pdf" target="_blank" rel="noopener">The Sovereign Blueprint</a><small>PDF · 20.0 MB</small></li>
+<li class="item" data-search="the_sovereign_schematic.pdf the sovereign schematic"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Sovereign_Schematic.pdf" target="_blank" rel="noopener">The Sovereign Schematic</a><small>PDF · 16.2 MB</small></li>
+<li class="item" data-search="the_state_zero_blueprint.pdf the state zero blueprint"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_State_Zero_Blueprint.pdf" target="_blank" rel="noopener">The State Zero Blueprint</a><small>PDF · 23.4 MB</small></li>
+<li class="item" data-search="the_ternary_aml_blueprint.pptx the ternary aml blueprint"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Ternary_AML_Blueprint.pptx" target="_blank" rel="noopener">The Ternary AML Blueprint</a><small>PPTX · 16.2 MB</small></li>
+<li class="item" data-search="the_ternary_blueprint_(2).pdf the ternary blueprint (copy)"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Ternary_Blueprint_(2).pdf" target="_blank" rel="noopener">The Ternary Blueprint (copy)</a><small>PDF · 21.7 MB</small></li>
+<li class="item" data-search="the_ternary_constitution.pptx the ternary constitution"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Ternary_Constitution.pptx" target="_blank" rel="noopener">The Ternary Constitution</a><small>PPTX · 26.2 MB</small></li>
+<li class="item" data-search="the_ternary_covenant.pdf the ternary covenant"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Ternary_Covenant.pdf" target="_blank" rel="noopener">The Ternary Covenant</a><small>PDF · 23.4 MB</small></li>
+<li class="item" data-search="the_ternary_horizon.pdf the ternary horizon"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Ternary_Horizon.pdf" target="_blank" rel="noopener">The Ternary Horizon</a><small>PDF · 19.7 MB</small></li>
+<li class="item" data-search="the_ternary_legacy.pdf the ternary legacy"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Ternary_Legacy.pdf" target="_blank" rel="noopener">The Ternary Legacy</a><small>PDF · 14.1 MB</small></li>
+<li class="item" data-search="the_third_voltage.pptx the third voltage"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/THE_THIRD_VOLTAGE.pptx" target="_blank" rel="noopener">THE THIRD VOLTAGE</a><small>PPTX · 19.2 MB</small></li>
+<li class="item" data-search="the_vault_of_conscience.pdf the vault of conscience"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/The_Vault_of_Conscience.pdf" target="_blank" rel="noopener">The Vault of Conscience</a><small>PDF · 23.1 MB</small></li>
+<li class="item" data-search="tml_assured_governance.pdf tml assured governance"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/TML_Assured_Governance.pdf" target="_blank" rel="noopener">TML Assured Governance</a><small>PDF · 19.0 MB</small></li>
+<li class="item" data-search="tml_constitutional_architecture.pdf tml constitutional architecture"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/TML_Constitutional_Architecture.pdf" target="_blank" rel="noopener">TML Constitutional Architecture</a><small>PDF · 20.4 MB</small></li>
+<li class="item" data-search="triadic_sovereignty.pdf triadic sovereignty"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Triadic_Sovereignty.pdf" target="_blank" rel="noopener">Triadic Sovereignty</a><small>PDF · 18.9 MB</small></li>
+<li class="item" data-search="vault_of_conscience.pdf vault of conscience"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Slides/Vault_of_Conscience.pdf" target="_blank" rel="noopener">Vault of Conscience</a><small>PDF · 21.8 MB</small></li></ul><p class="muted"><a href="https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/index.html">← Back to Slides</a></p></main><script>const q=document.getElementById('q'),r=[...document.querySelectorAll('.item')],c=document.getElementById('count');q.addEventListener('input',()=>{let n=0,v=q.value.toLowerCase().trim();r.forEach(x=>{let s=x.dataset.search.includes(v);x.hidden=!s;if(s)n++});c.textContent=n+' of '+r.length+' files'});</script></body></html>

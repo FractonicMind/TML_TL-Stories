@@ -1,28 +1,11 @@
-# Interviews — TML & TL Audio Collection
+# Interviews
 
-**[Browse all interviews →](https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Interviews/index.html)**
+185 M4A audio recordings.
 
-110+ audio interviews by and about Lev Goukassian exploring Ternary Moral Logic (TML) and Ternary Logic (TL). All files are M4A format and play directly in your browser.
+**[Open the searchable catalogue](https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/Interviews/index.html)**
 
----
 
-## Thematic Groups
 
-**The Sacred Zero & Hesitation** — The foundational concept: why AI must be able to say "I don't know," and the physics of forcing machines to pause before irreversible actions.
+- [Back to archive home](https://fractonicmind.github.io/TML_TL-Stories/NoteBookLM/index.html)
 
-**Hardwiring Conscience into Silicon** — The technical hardware journey: encoding ethics into physical resistance, the DLLA-TL architecture, and the Constitutional Gate.
-
-**Lev Goukassian — The Man & The Frameworks** — Personal and biographical interviews: building under a terminal diagnosis, the creator's responsibility, and the architecture of legacy.
-
-**Finance, Markets & Governance Applications** — TML and TL applied to high-frequency trading, financial fraud prevention, market stability, and EU AI Act compliance.
-
----
-
-## Adding New Interviews
-
-Open `index.html` and add a new `<a class="audio-link">` entry under the appropriate theme. Follow the existing pattern exactly.
-
----
-
-*The first responsibility of a creator is not invention. It is consequence.*
-— Lev Goukassian
+Static archive. Original media files are preserved; catalogue links open the published media directly.
