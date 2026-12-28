@@ -1,4 +1,4 @@
-# The Woman Who Counted What the System Could Not See
+# The Woman Who Counted What the System Could Not Se
 
 
 ![Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/The_Storm_That_Disappeared_from_the_Data.png).
