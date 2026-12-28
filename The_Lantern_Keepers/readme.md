@@ -52,7 +52,7 @@ The goal is not to promise that TML or TL will solve every problem. The goal is 
 
 ## Who can contribute?
 
-![The Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/Lantern_Keepers_1.png)
+![The Lantern Keepers](https://github.com/FractonicMind/TML_TL-Stories/blob/main/images/Lantern_Keepers.png)
 
 People from many backgrounds can help in different ways:
 
